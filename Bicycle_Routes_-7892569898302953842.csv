@@ -1,0 +1,733 @@
+﻿OBJECTID,Location,Type,Facility,Surface,Difficulty_To,Difficulty_From,Comment,GlobalID,last_edited_date,Shape__Length
+1,BARBARA DR,On Street,None,Asphalt,Easy,Easy,1,c674f9b7-cbb5-4174-a091-1fd1b04a88e5,4/14/2022 7:08:24 PM,1108.14924818572
+2,SB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,,e36ee75f-8264-4ddc-9e05-782c07280440,,1120.3249353678
+3,EASTWOOD ST,On Street,None,Asphalt,Easy,Easy,3,35df29a5-6f2e-465d-ba3a-ed7c6d7a33e9,4/14/2022 7:08:24 PM,746.784660255405
+4,NB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,4,a218b1ae-0c87-4c12-be4e-93efbbd19e20,4/14/2022 7:08:24 PM,417.971183679436
+5,W MLK DR,On Street,None,Asphalt,Easy,Easy,,4db159d5-6268-4311-b9b0-a81c2d0e92b4,,213.200061006049
+6,CHESTNUT ST,On Street,Sharrow,Asphalt,Easy,Easy,6,b87c989a-f3c0-4491-aed7-8d88bad9c9b6,4/14/2022 7:08:26 PM,400.545648730675
+7,SCOTT ST,On Street,None,Asphalt,Easy,Easy,,8da19d76-61cf-4f83-bbad-bd539f6dae38,,371.185956855491
+8,BLISS LN,On Street,None,Asphalt,Easy,Easy,8,43231154-b841-40a9-9650-20865f61eb2c,4/14/2022 7:08:24 PM,345.960359254103
+9,HWY 123,On Street,None,Asphalt,Difficult,Difficult,,78bbcdc5-c116-4e2c-a66c-816c803a4224,,328.437935409099
+10,SCHULLE DR,On Street,Sharrow,Asphalt,Intermediate,Intermediate,11,a15b2c03-e46b-4225-9261-0e8141b4a7c9,4/14/2022 7:08:26 PM,1657.30593070086
+11,CLARK AVE,On Street,None,Asphalt,Easy,Easy,12,aa3851f2-b04a-4b23-b931-e52ccaed59ec,4/14/2022 7:08:24 PM,295.125145689856
+12,N EDWARD GARY ST,On Street,None,Asphalt,Easy,Easy,13,1af9c1d2-1fcf-4a6c-a19c-41330d2655a3,4/14/2022 7:08:24 PM,400.159023539751
+13,LEAH AVE,Off Road,Shared Use Path,Concrete,NA,,14,2d2f4a8f-9a7b-42c0-b62d-4955c2172d30,4/14/2022 7:08:24 PM,37.8234062252222
+14,HAZELTON ST,On Street,None,Asphalt,Easy,Easy,15,028d1834-2d2f-4f44-aa53-096352c682a1,4/14/2022 7:08:24 PM,340.711703954293
+15,KNOX ST,On Street,None,Asphalt,Easy,Easy,,18422717-d6d8-42ad-a14e-0b46c1b55bc9,,375.300793451788
+16,N OLD BASTROP HWY,On Street,None,Asphalt,Intermediate,Intermediate,,021d4cbc-0afb-4b1a-8433-37aabd619e2f,,3302.98544128937
+17,LIME KILN RD,On Street,None,Asphalt,Intermediate,Intermediate,,02e68825-1e34-44a5-be5c-3d6afd053b2d,,3470.17255875487
+18,HUNTERS HILL DR,On Street,Sharrow,Asphalt,Easy,Easy,19,05bf4632-a1b5-49f8-aa9d-347f370676df,4/14/2022 7:08:26 PM,483.805709924371
+19,BLANCO ST,On Street,None,Asphalt,Easy,Easy,,6f81ce0f-a5e7-47d2-89cc-e2119386c102,,347.219282328261
+20,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,,ad0ccb88-b752-4575-842c-b88292967757,7/17/2018 8:45:58 PM,272.867385153501
+21,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,cdd1b499-cb6f-4898-9552-4e630df133bd,,380.300172109179
+22,ALABAMA ST,On Street,None,Asphalt,Easy,Easy,,5e527145-231b-4a2b-a95c-92677a97537b,,258.430248677489
+23,CITY PARK,Off Road,Shared Use Path,Concrete,NA,,25,866ffb03-714a-423f-b66f-ee52d49d1440,4/14/2022 7:08:24 PM,1328.30625701324
+24,HWY 21,On Street,None,Asphalt,Intermediate,Intermediate,,534e7d95-ce0b-4e83-950c-5b7499466ceb,,549.82028573849
+25,RATTLER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,28,960708d0-0fea-4882-8ba8-95a8d4402223,4/14/2022 7:08:24 PM,4136.59897802109
+26,E HUTCHISON ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,29,303b7c6e-8daf-41d6-a33c-553db6a77244,4/14/2022 7:08:24 PM,146.362986068337
+27,E HUTCHISON ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,30,3b78a647-c0de-4a2d-9767-24bbddee510e,4/14/2022 7:08:24 PM,216.090350130098
+28,S LBJ DR,On Street,Dedicated and Buffered Lane,Asphalt,Easy,Intermediate,One Way,f1c01f3e-0c8f-44bf-a7cb-26d7e931e8b1,3/24/2021 8:48:54 PM,327.318814352029
+29,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,adc1dcec-a216-4881-913d-f91db556fe0e,4/1/2021 9:07:08 PM,6117.83208124351
+30,NB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,,1bd5d4b3-ca4e-4fad-a9c8-3cabef61e80b,,1105.29363515663
+31,E SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,35,2532fcdf-eae5-436f-9eff-a1ee70079077,4/14/2022 7:08:24 PM,207.899394145548
+32,HUNTERS HILL DR,On Street,Sharrow,Asphalt,Easy,Easy,36,c6cda359-f91b-42ea-a9ce-6dfd3f07f7cb,4/14/2022 7:08:26 PM,1007.98328071744
+33,PARKER DR,On Street,None,Asphalt,Easy,Easy,37,5e3b7543-9024-465d-ab63-29f3aca70a75,4/14/2022 7:08:24 PM,927.799002258655
+34,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,38,134a2c16-e040-44a1-b57d-bcdde56e9585,4/14/2022 7:08:24 PM,748.261330891334
+35,W HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,39,de2878dc-d99b-4304-afab-60662d6fb7e4,4/14/2022 7:08:24 PM,415.464796870564
+36,MANDALAY LN,On Street,None,Asphalt,Easy,Easy,40,db5fe999-c546-41db-b012-411b4a9added,4/14/2022 7:08:24 PM,273.5012741685
+37,LEE ST,On Street,None,Asphalt,Easy,Easy,,eaacae4d-921f-4eb1-bbb2-55fab44e33c5,,554.452692545051
+38,ROOSEVELT ST,On Street,None,Asphalt,Easy,Easy,,f3fbe52a-c8db-416a-98d5-296e5780a2a6,,334.037267988783
+39,PROSPECT ST,On Street,None,Asphalt,Easy,Easy,,26b4d4a2-4192-4fe7-8e59-d5c512def7f1,,447.711028719794
+40,S LBJ DR,On Street,None,Asphalt,Easy,Easy,,ee6bda13-fdf0-488c-97ea-48b1448a2f1d,,391.954826104516
+41,CLARK AVE,On Street,None,Asphalt,Easy,Easy,,47d359f9-e0a0-4516-8fe0-438e081b98fa,,92.3302656762127
+42,S OLD STAGECOACH RD,On Street,None,Asphalt,Intermediate,Intermediate,,d04e003a-7d1f-440f-941c-77588590b5d9,,1922.33207635241
+43,N MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,4ca4e560-ca2d-4ce2-8b5d-0abaf8f7791c,,188.368489943926
+44,RIVERSIDE DR,On Street,None,Asphalt,Easy,Easy,,70a057be-d55f-4f31-848f-adc285d01531,,288.549503937547
+45,CITY PARK,Off Road,Shared Use Path,Concrete,NA,,51,febd93dd-f346-48c3-ad18-36d58cc25903,4/14/2022 7:08:24 PM,241.0204272021
+46,CHEATHAM ST,On Street,Sharrow,Asphalt,Easy,Easy,52,8906b335-835f-421f-b121-94e336698efb,4/14/2022 7:08:24 PM,957.135963188724
+47,E MLK DR,On Street,Dedicated and Buffered Lane,Asphalt,Easy,Easy,53,0cc20066-f20c-4ee0-ba6f-5b75afaf6a67,4/14/2022 7:08:24 PM,212.655675942984
+48,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,291ec24d-2476-4351-bb11-a3acb28bbd30,,170.04038591021
+49,ROOSEVELT ST,On Street,None,Asphalt,Easy,Easy,,cfdde0ff-d6af-4d9c-bb35-b837546d42f4,,406.413060775144
+50,BLANCO ST,On Street,None,Asphalt,Easy,Easy,,48b30c53-e144-4a7b-9385-e831bf113c3f,,369.253918346819
+51,JACKMAN ST,On Street,None,Asphalt,Easy,Easy,,e8decff9-a9dd-400a-9a63-4f857b9cc9c6,,389.255505459638
+52,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,59,664d5a56-e581-4cfc-97ef-acbfa7dadbf8,4/14/2022 7:08:24 PM,299.84825754556
+53,KNOX ST,On Street,None,Asphalt,Easy,Easy,,0546ada8-4543-4196-8c42-66f3177f4991,,486.232070812767
+54,JACKMAN ST,On Street,None,Asphalt,Easy,Easy,,5f079501-7e69-4898-b783-731ccac0e1b8,,389.133340319473
+55,S STAGECOACH TRL,On Street,Dedicated Lane,Asphalt,Easy,Easy,63,b39a73d5-78fb-4c8d-9200-3ca9ef94b907,4/14/2022 7:08:24 PM,2186.65122456528
+56,SAN MARCOS SPRINGS DR,On Street,None,Asphalt,Intermediate,Intermediate,65,5a0ed473-8c63-4daf-ad63-a3798860489c,4/14/2022 7:08:24 PM,1774.67640213519
+57,N LBJ DR,On Street,None,Asphalt,Easy,Easy,,e9ebc496-7e83-4796-8e1e-7df439d3eab3,,251.024889365155
+58,ALLEN ST,On Street,None,Asphalt,Easy,Easy,67,2bd6bc5b-b28d-4fb5-af71-485c3a5a2bee,4/14/2022 7:08:24 PM,307.29013363306
+59,PAT GARRISON ST,On Street,Sharrow,Asphalt,Easy,Easy,68,eb0faf00-bbf0-4554-9941-d7c656da653c,4/14/2022 7:08:24 PM,355.612125189234
+60,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,,b01f4ce2-9c5e-4b53-9d72-25d2abaaf037,4/1/2021 8:58:31 PM,148.232174030217
+61,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,71,f43429f5-b33b-4909-ba9a-fc20e6423958,4/14/2022 7:08:24 PM,374.014736139495
+62,POST RD,On Street,None,Asphalt,Intermediate,Intermediate,,5abe6caa-67fa-4c94-bc3d-eef6a0667a8b,,1668.90703379721
+63,PATRICIA DR,On Street,None,Asphalt,Easy,Easy,73,c4b81a62-6f56-496a-9990-15fe6a8eba0a,4/14/2022 7:08:24 PM,293.014318967829
+64,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,74,3e26989b-928f-4f9b-ac3d-3c101f6547ae,4/14/2022 7:08:24 PM,371.744508047172
+65,CLYDESDALE DR,On Street,None,Asphalt,Easy,Easy,,fc0e3961-970f-4c41-b673-09990c346fd2,,1008.82101421643
+66,STAGECOACH TRL,On Street,None,Asphalt,Easy,Easy,,714f7726-0192-4a45-a182-fad9e35b2f1e,,821.488324052658
+67,POST RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,77,441e6ec8-c2a2-4fad-8463-cf296d7264b5,4/14/2022 7:08:24 PM,1162.01637155653
+68,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,,8d44748b-e0f4-4f11-b6cb-7bb9d0e834ab,,126.667974254713
+69,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,d9b3aadf-04c5-4f48-8569-72b8b4a14055,4/1/2021 9:07:08 PM,564.964059434781
+70,MUSTANG LN,On Street,None,Asphalt,Easy,Easy,,d3ab4749-9b69-453b-a49c-f5c88bbe3a5b,,3279.83468574253
+71,STAPLES RD,On Street,None,Asphalt,Easy,Easy,,9ec74079-9c69-4562-9c44-7953df9e8664,,312.863715528881
+72,SCOTT ST,On Street,None,Asphalt,Easy,Easy,,1590320f-9e88-4b1e-917d-75339d04d490,,240.951236910217
+73,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,9acdf335-522e-48e7-b515-40a76d71c177,,90.2484974863116
+74,AQUARENA SPRINGS DR,On Street,None,Asphalt,Easy,Easy,,ecea41de-2bed-4db8-8c16-fbb3ec67ad87,,339.749871215742
+75,W HUTCHISON ST,On Street,None,Asphalt,Easy,Easy,85,0bb8ce04-37f4-4f94-aac3-b99042609147,4/14/2022 7:08:24 PM,357.554591476587
+76,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,86,599a65e0-a6e3-41bb-885a-c6eadc27d0db,4/14/2022 7:08:24 PM,605.871100207818
+77,CHEATHAM ST,On Street,None,Asphalt,Easy,Easy,87,8a3e0fb9-0130-432a-b8ef-62c69b164219,4/14/2022 7:08:24 PM,565.59593693187
+78,ALAMO ST,On Street,Sharrow,Asphalt,Easy,Easy,89,f637dcb2-1bde-49b8-8bd8-e19569ad6918,4/14/2022 7:08:26 PM,446.224056677251
+79,MILL ST,On Street,Sharrow,Asphalt,Easy,Easy,,15f92a10-18c7-44e9-a283-88c396da8410,,515.250368003526
+80,CENTERPOINT RD,Wide Shoulder,None,Asphalt,Easy,Easy,,c8bde186-ca36-4195-9848-fa267b609703,4/1/2021 9:07:08 PM,195.206500642182
+81,OLD MARTINDALE RD,On Street,None,Asphalt,Intermediate,Intermediate,,f89e5575-9fb0-4463-8b7e-1aa1045c15a8,,7300.09823425973
+82,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,2f1d6cb7-8849-4fb8-a953-b77873a5f130,,403.164002854679
+83,OLD RANCH ROAD 12,On Street,None,Asphalt,Difficult,Difficult,,9f17e3a1-5e5c-4aec-bd14-4736746b92b4,,97.8648283838888
+84,N EDWARD GARY ST,On Street,None,Asphalt,Easy,Easy,,7f1ecf8d-e825-4c9c-ab78-363a8340a930,,716.801354620898
+85,N MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,6991aeff-73d6-4641-b3e2-21170050b5e3,,89.5222038596514
+86,CHESTNUT ST,On Street,Sharrow,Asphalt,Easy,Easy,97,0e602c44-6e9d-4578-ba78-caf3b1843bd8,4/14/2022 7:08:26 PM,406.802053952721
+87,BLISS LN,On Street,None,Asphalt,Easy,Easy,98,baf0fa84-94fa-436f-9cd6-17b20bf870f4,4/14/2022 7:08:24 PM,333.343966976717
+88,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,,7fc1f1aa-72cb-4720-8805-79058e8ae5c8,,372.690724835666
+89,POST RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,100,f5d3a6f8-fa58-4bc0-8f50-137f22944fd8,4/14/2022 7:08:24 PM,912.190963936879
+90,BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,,e7339600-7186-4087-9415-c1b86bba0bc1,,703.755447269393
+91,E HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,102,a5642320-efd8-4570-ac67-574ca4d4265b,4/14/2022 7:08:24 PM,297.173663733286
+92,GIRARD AVE,On Street,None,Asphalt,Easy,Easy,,46cef347-ed8a-4a66-afd5-16661d41bebf,,412.773306993812
+93,N OLD BASTROP HWY,On Street,None,Asphalt,Intermediate,Intermediate,,426ca069-e5f4-42e4-be2f-231af7d30f56,,9946.34427661484
+94,STURGEON DR,On Street,None,Asphalt,Easy,Easy,105,303351bd-caa2-40f4-aacd-05c22f2f8478,4/14/2022 7:08:24 PM,1042.24270867564
+95,BROADWAY ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,,4a66af94-b68a-4165-b2dc-1877ab25f6d9,,25.8562481742687
+96,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,e3c9b0a4-0fb5-4e04-9a6f-4be5896002a7,,304.472057426539
+97,BROADWAY ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,108,9482d33f-83ba-4ef2-944f-dc8eaba7075f,4/14/2022 7:08:24 PM,320.083284206386
+98,CHILDREN'S PARK,Off Road,Park Trail,Crushed Granite,NA,,Varies 10 ft or more,846e82f1-a6b1-4b54-b7c9-d4e7a2a302ab,7/17/2018 4:41:45 PM,373.456329116812
+99,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,110,289a275d-06f3-4155-80c3-cc5f1f5b6e40,4/14/2022 7:08:24 PM,402.891000945893
+100,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,111,36a1f284-4931-47c7-9d18-50d8b50139f0,4/14/2022 7:08:24 PM,850.012459325468
+101,N COMANCHE ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,112,8fe77219-b1fb-427b-b46c-3d417748b791,4/14/2022 7:08:24 PM,515.791302407576
+102,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,5b3dd4ca-1be1-4b1d-bd90-02039379848f,,841.859466420481
+103,ROGERS ST,On Street,None,Asphalt,Easy,Easy,114,975bd3ff-eea3-4925-850f-a1b0cb164ff7,4/14/2022 7:08:24 PM,138.804157088007
+104,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,,a2a9562e-86ec-4da7-acd0-55f85bcbdfef,,200.042602137578
+105,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,116,1163733b-2484-4111-94cf-5cfedf29ed72,4/14/2022 7:08:24 PM,360.144769990409
+106,ALABAMA ST,On Street,None,Asphalt,Easy,Easy,,8be7d20e-a0f0-420e-99a3-21b790651dd4,,599.521616299256
+107,HAYS ST,On Street,None,Asphalt,Intermediate,Intermediate,,1453ebe8-90d7-4058-8f38-c2291baf6b6c,,590.320409933795
+108,HWY 21,On Street,None,Asphalt,Intermediate,Intermediate,,773a1140-92b6-43f0-a1a1-1bc2171dc508,,357.094843613662
+109,COERS DR,On Street,Sharrow,Asphalt,Easy,Easy,,a7382bf5-1c7e-4439-9c0d-95c53d764398,3/7/2022 10:24:26 PM,649.750903962392
+110,STURGEON DR,On Street,None,Asphalt,Easy,Easy,121,6365ac00-ce2a-40b3-9f12-048dbab97118,4/14/2022 7:08:24 PM,714.600652889613
+111,LEE ST,On Street,None,Asphalt,Easy,Easy,,00064064-e5cd-4826-bfb2-24278a70a0ac,,254.312370346052
+112,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,,81132f9b-a78f-4d77-8373-987a72d73b99,,356.080875813135
+113,PATRICIA DR,On Street,None,Asphalt,Easy,Easy,124,92b0bad7-3579-429d-aebd-0b96ba386ae9,4/14/2022 7:08:24 PM,142.21745467229
+114,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,125,879a866d-10b6-4fe4-bdaa-0b30f56ab2fa,4/14/2022 7:08:24 PM,396.893259973393
+115,CM ALLEN PKWY,On Street,None,Asphalt,Easy,Easy,,103ba429-80cb-4575-ba76-3a27f83eda1f,,487.026928691741
+116,HUGHSON DR,Wide Shoulder,None,Asphalt,Easy,Easy,127,10d47cf0-8e01-4a6d-a75e-a5205096ba21,4/14/2022 7:08:24 PM,240.132728021459
+117,BROADWAY ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,128,d9bdab06-35dd-489b-9d86-6642cd93516c,4/14/2022 7:08:24 PM,774.340346826574
+118,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,3e3a7500-15bc-43e4-b83d-3263abfc5efb,4/1/2021 9:07:08 PM,800.970274039381
+119,LOVE ST,On Street,None,Asphalt,Easy,Easy,,7bf8ba96-0de3-4445-8636-ea7afa2e2903,,436.274306039147
+120,OLD RANCH ROAD 12,On Street,None,Asphalt,Difficult,Difficult,,d84fea39-165a-4a3f-9812-a668f1ae3bec,,1484.98103988593
+121,COUNTRY ESTATES DR,On Street,None,Asphalt,Easy,Easy,,06eec79b-e5b7-45fd-88d0-a9382d219b27,,1341.14746018123
+122,HWY 21,On Street,None,Asphalt,Intermediate,Intermediate,,f05bec06-576f-4465-a7c2-d30dc6df90b2,,1778.10206086527
+123,POST RD,On Street,None,Asphalt,Easy,Easy,,7dc13b03-e24e-4fd0-9593-bf04a7b4ed12,,39.6988033677929
+124,LINDA DR,On Street,None,Asphalt,Easy,Easy,135,46114816-edd9-4cc8-aa9c-75d974766c4a,4/14/2022 7:08:24 PM,1573.7382092586
+125,OWENS ST,On Street,Sharrow,Asphalt,Easy,Easy,136,9c18740a-d86e-4412-9e8a-63c2a743184c,4/14/2022 7:08:26 PM,336.197896909673
+126,LEAH AVE,On Street,None,Asphalt,Intermediate,Intermediate,,8194b9fe-dcd5-4732-aab2-5065d2a6aaf0,,738.411331373276
+127,MCKIE ST,On Street,None,Asphalt,Easy,Easy,,03e80763-1046-4aa7-bb62-bbe35236f66f,,65.6528580864915
+128,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,139,79510c52-e28d-4ef5-bf70-3de0d5345357,4/14/2022 7:08:24 PM,362.038179882651
+129,S OLD BASTROP HWY,On Street,None,Asphalt,Intermediate,Intermediate,,364957dc-3ee1-438f-aeaf-dbe31d9324a6,,2629.91385237854
+130,PERKINS ST,On Street,None,Asphalt,Easy,Easy,141,aebc3a78-3ec0-44ba-9870-482f4a05320c,4/14/2022 7:08:24 PM,1131.98517419239
+131,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,142,4c3cc5fb-9fc4-4549-9e9d-5ba914d22674,4/14/2022 7:08:24 PM,1287.70273505034
+132,LEAH AVE,On Street,None,Asphalt,Intermediate,Intermediate,143,14feb90e-5f0a-4df6-873e-e44aa6e681e4,4/14/2022 7:08:24 PM,28.3458970645159
+133,NB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,144,c720d34b-593e-4829-821a-215eefe07664,4/14/2022 7:08:24 PM,799.82673282247
+134,N OLD BASTROP HWY,On Street,None,Asphalt,Intermediate,Intermediate,,c8eb9245-786e-43d9-a754-7f2840ef7c4e,,4637.37757124311
+135,STAPLES RD,On Street,None,Asphalt,Difficult,Difficult,,b2c6b3d0-2149-4bc0-859e-81444163380f,,585.816048933125
+136,W HUTCHISON ST,On Street,None,Asphalt,Easy,Easy,,5c1f1c99-9f4d-45d6-8c00-1740964016ed,,209.378869034273
+137,HWY 21,On Street,None,Asphalt,Intermediate,Intermediate,,5344e50e-646e-4d6b-b9da-759aafd086f7,,1558.63945775609
+138,STAPLES RD,On Street,None,Asphalt,Difficult,Difficult,,591d4d5e-0e82-49fc-831d-14cbbc35a075,,445.556396055342
+139,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,787ea29e-d3ba-482a-87d8-da3b591f9861,,46.2001000215004
+140,W MLK DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,152,5e4738d1-3fec-4aaa-857f-e2d358e7a905,4/14/2022 7:08:24 PM,207.481651255224
+141,CRYSTAL RIVER PKWY,On Street,None,Asphalt,Easy,Easy,153,70559ba7-b9d2-40dc-add1-15a10219d816,4/14/2022 7:08:24 PM,264.212902850218
+142,THORPE LN,On Street,Sharrow,Asphalt,Difficult,Difficult,,bf5d37d6-65fd-435a-9714-bc1b69bb5575,,567.083752408739
+143,BROADWAY ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,156,5dd46d2d-c463-4ff1-9859-272006113920,4/14/2022 7:08:24 PM,234.473880127271
+144,C M ALLEN PKWY,On Street,Dedicated Lane,Asphalt,Easy,Easy,157,470675ab-8e12-41c7-9e5a-6a1213158b6c,4/14/2022 7:08:24 PM,305.983174795355
+145,MIDWAY ST,On Street,None,Asphalt,Easy,Easy,158,aac16867-5384-4f86-91d9-f8cabec20169,4/14/2022 7:08:24 PM,505.272651950589
+146,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,5f6e3a48-7923-47a8-a411-fea7b1e6f5e2,,300.401971213114
+147,THORPE LN,On Street,Sharrow,Asphalt,Difficult,Difficult,160,d7daf548-5f50-4f24-8de3-051fe248f3ff,4/14/2022 7:08:24 PM,1637.77477417505
+148,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,162,66050458-eeba-4908-bfa7-4d532852abb9,4/14/2022 7:08:24 PM,978.312765191562
+149,OLD RANCH ROAD 12,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,f708efd8-eef2-4c64-9162-6fad1b6cddf0,4/1/2021 9:07:08 PM,623.994119886082
+150,W Sessom Dr,On Street,Dedicated and Buffered Lane,Concrete,Difficult,Intermediate,,3b5d0afd-afe0-4e9b-b4e1-17e1a18e24cc,3/28/2024 3:38:14 PM,522.077332646067
+151,W MLK DR,On Street,None,Asphalt,Easy,Easy,,bc77507e-9061-4d1f-99d9-aa6f23d731c7,,280.078421205873
+152,COUNTRY ESTATES DR,On Street,None,Asphalt,Easy,Easy,,8c4daede-886c-4167-a094-92972aa149e2,,444.582764413808
+153,N COMANCHE ST,On Street,None,Asphalt,Easy,Easy,,da6dc376-7b59-4e6f-b5ab-2789bdd72446,,377.924335518457
+154,UHLAND RD,On Street,None,Asphalt,Easy,Easy,,858b4c7c-b19e-4b85-a35b-b61db8df7e41,,1204.83047848264
+155,HAZELTON ST,On Street,None,Asphalt,Easy,Easy,170,b75f8e19-5cb7-4722-b359-d138353a3e4f,4/14/2022 7:08:24 PM,338.704904373283
+156,CAPE'S CAMP PARK,Off Road,Shared Use Path,Concrete,NA,,171,052505a4-5455-4ef9-9551-180c4d1afcf1,4/14/2022 7:08:24 PM,2293.67877595746
+157,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,172,7393b441-565b-4b30-981b-806cb1f80146,4/14/2022 7:08:24 PM,300.243469462144
+158,UNIVERSITY DR,On Street,None,Asphalt,Easy,Easy,,ba32cf31-17fd-4953-b316-8644458841ab,,1306.73769116225
+159,S STAGECOACH TRL,Wide Shoulder,None,Asphalt,Easy,Easy,"FY19-15106 removed bike lanes, also 2021 aerial ",94f5be22-9801-45e5-9207-db5a4d1737a6,4/1/2021 9:07:08 PM,783.716197014116
+160,ROGERS ST,On Street,None,Asphalt,Easy,Easy,175,80835923-a8f9-4677-b58e-3073b7d57023,4/14/2022 7:08:24 PM,219.683400896122
+161,HARRIS HILL RD,On Street,None,Asphalt,Easy,Easy,,fc58046f-18e2-4ba8-bdca-a24fed8bf69d,,7601.6852862741
+162,JUAN VERAMENDI PLAZA PARK,Off Road,Shared Use Path,Concrete,NA,,8 ft shared use path,67263bd7-b914-4546-a881-d57d13feb9e8,7/17/2018 4:31:35 PM,329.015966405981
+163,S MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,96b60529-d16a-4034-a8ad-cbe5ce39b157,,482.783630893674
+164,ROOSEVELT ST,On Street,None,Asphalt,Easy,Easy,,ce0d7baa-3178-4c9b-a609-dc829ef51150,,408.769281541088
+165,NB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,180,bfb87984-cbae-4421-a89d-e2262b156f94,4/14/2022 7:08:24 PM,618.98993716512
+166,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,,dd0a1fa6-d755-4bee-885c-4719988bc76a,,364.910682151004
+167,W BLUEBONNET DR,On Street,None,Asphalt,Easy,Easy,182,eec15768-b860-48cd-8536-91043ab0dcb6,4/14/2022 7:08:24 PM,318.3463523128
+168,SCOTT ST,On Street,None,Asphalt,Easy,Easy,,2f7987ae-fb9a-4ee1-b783-c49cf488cbbd,,342.819649217117
+169,PERKINS ST,On Street,None,Asphalt,Easy,Easy,184,eee9bbef-04c9-404b-bd61-a87707f4ecd3,4/14/2022 7:08:24 PM,378.108619660309
+170,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,185,74bce0f4-5a04-4c35-8350-c3e393a9df2a,4/14/2022 7:08:24 PM,185.677851797865
+171,W MLK DR,On Street,None,Asphalt,Easy,Easy,,62428686-e24a-4e4a-bc5e-aed3eb5beaf3,,191.63923992431
+172,WONDER WORLD DR,On Street,None,Asphalt,Intermediate,Intermediate,,362a27fc-e209-4dfd-9949-48fea03e4c10,,2537.78183561877
+173,KNOX ST,On Street,None,Asphalt,Easy,Easy,,05361283-83e6-4314-b124-baa179886283,,261.587580392516
+174,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,77a166ef-c353-4fcc-94b6-53b3dc4f8ee1,,141.144100634321
+175,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,f9c094fc-56a9-4755-a246-24ecc628f519,,275.365672760964
+176,LINDA DR,On Street,None,Asphalt,Easy,Easy,191,b9eb483f-cdc1-488e-a012-d396910791c1,4/14/2022 7:08:24 PM,788.178723378171
+177,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,,590333f0-e867-4e61-afc8-27b7d8ef822d,,377.373160175408
+178,WB HWY 80,On Street,None,Asphalt,Intermediate,Intermediate,,96bc91b1-811b-47ce-9958-18b6c94216c4,,1247.06520625924
+179,HUGHSON DR,Wide Shoulder,None,Asphalt,Easy,Easy,194,4efa125e-76d5-4f12-b1bd-5583f83aa926,4/14/2022 7:08:24 PM,218.592830789222
+180,N COMANCHE ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,195,079d6d91-391a-4261-9164-a37519d8eeb8,4/14/2022 7:08:24 PM,342.496139077758
+181,OLD RANCH ROAD 12,On Street,None,Asphalt,Difficult,Difficult,,cedfaf62-b317-4601-ae03-837cc5194251,,1384.33427964049
+182,QUAIL CREEK DR,On Street,None,Asphalt,Easy,Easy,197,8727b683-4039-4260-98b9-0df12952cc0d,4/14/2022 7:08:24 PM,483.123719417141
+183,DIXON ST,On Street,None,Asphalt,Easy,Easy,,3d2df567-0a53-4740-bdd8-b8f839f7ae5a,,103.5824509363
+184,AQUARENA SPRINGS DR,On Street,None,Asphalt,Easy,Easy,,6a832b4e-dd81-41d3-81a2-a8fd3f8bc0e6,,735.490618297653
+185,GRAVEL ST,On Street,None,Asphalt,Easy,Easy,,0e329242-ab8b-4b44-ac85-166b928cb75e,,756.446325234474
+186,MILL ST,On Street,Sharrow,Asphalt,Easy,Easy,201,397708ae-b137-4b97-8ecb-c7e35873a883,4/14/2022 7:08:24 PM,366.653120451524
+187,PROSPECT ST,On Street,None,Asphalt,Easy,Easy,,38b36c50-56ca-417d-addf-586e33e4beb6,,114.391197400721
+188,W HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,,0051106d-2e6a-4d9d-8b0b-44e213cc3d3d,,277.12327267209
+189,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,,530abcdc-68b6-45a7-9d59-73693e76e6a9,,162.495774649133
+190,STAPLES RD,On Street,None,Asphalt,Difficult,Difficult,,2e33e9cb-8c0f-487b-a789-99effeda79b9,,1138.95406472347
+191,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,207,e1d654ba-cdf4-47cf-935b-8436e585ce84,4/14/2022 7:08:24 PM,387.108573468222
+192,WARDEN LN,On Street,None,Asphalt,Easy,Easy,208,ed721ea5-4f57-4448-ace9-d8ec4a05548c,4/14/2022 7:08:24 PM,212.575359159317
+193,YARRINGTON RD,Wide Shoulder,None,Asphalt,Easy,Easy,,7ec7fed7-6908-4dad-bf52-49c90c04fc9d,4/1/2021 9:07:08 PM,2769.22685649643
+194,KNOX ST,On Street,None,Asphalt,Easy,Easy,,6953677d-6c16-4018-ad49-9364fba7cca3,,261.629967604818
+195,W MCCARTY LN,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,4002a0f1-2f7a-49ea-bc30-cc78cafe9f4f,4/1/2021 9:07:09 PM,725.929893165889
+196,BUGG LN,On Street,None,Asphalt,Easy,Easy,212,d2d71a4a-b114-411a-9d81-cac8fa97721a,4/14/2022 7:08:24 PM,346.279594419864
+197,N LBJ DR,On Street,None,Asphalt,Intermediate,Intermediate,One Way,1ea550f5-d2ab-4432-bc3d-d9c6bdf2ddc7,3/24/2021 8:48:54 PM,355.173765780387
+198,N LBJ DR,On Street,None,Asphalt,Easy,Easy,,39454c15-73ce-41a8-a522-0a1d7a7c28d9,,329.840902380666
+199,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,215,e8f09461-4645-463c-b987-dd42b1c88bd2,4/14/2022 7:08:24 PM,888.972396332338
+200,RATTLER RD,Wide Shoulder,Dedicated Lane,Asphalt,Easy,Easy,216,2d815c6c-dd9f-4b69-bbf1-cbf5d30edb51,4/14/2022 7:08:26 PM,882.396643212085
+201,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,217,d1ef430f-6db0-4078-9e4c-ac723f6c1587,4/14/2022 7:08:24 PM,800.65303827404
+202,W MLK DR,On Street,None,Asphalt,Easy,Easy,,ac699bda-c1c4-4a52-8a71-c946b219dd47,,351.102085427403
+203,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,0d62a00e-5e8d-4d7b-8c26-b0821e43d09f,,259.346777239416
+204,SERUR ST,On Street,None,Asphalt,Easy,Easy,220,16e4c71b-87ac-423a-9b34-a3145d992769,4/14/2022 7:08:24 PM,235.670060123602
+205,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,,db8ae71c-d604-4ce6-ade3-e8f0180574f9,,368.261590487695
+206,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,1a370ada-dc09-47ef-aa8b-b24fbe2826ef,,229.719781554195
+207,LIME KILN RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,91254d39-dd5e-44ca-980b-10fabfaaa329,4/1/2021 9:07:09 PM,4367.24133363442
+208,RIVERSIDE DR,On Street,None,Asphalt,Easy,Easy,,ab9ef02f-4da5-4b82-8933-c7d000c772e3,,758.112837737676
+209,S MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,a842f155-1e90-4f54-80ff-7006970fd72d,,287.671542472992
+210,LEE ST,On Street,None,Asphalt,Easy,Easy,,a849f3c1-59cd-48bc-b9b8-37326443cd16,,424.911007831516
+211,SB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,,4691c7c7-5510-4d99-90d1-0a15020fc89b,,1035.37236108607
+212,LEAH AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,228,b610b93c-ce85-4c20-9613-7cca5048503b,4/14/2022 7:08:24 PM,1241.37953886705
+213,CENTERPOINT RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,b6b440e0-9188-457f-8a95-2d62cc5f1f67,4/1/2021 9:07:09 PM,931.920373754337
+214,HUNTER RD,On Street,Protected Lane,Asphalt,Intermediate,Intermediate,230,e12531a5-f9ab-4aee-801f-670a78d39228,4/14/2022 7:08:24 PM,2677.88218207845
+215,CHUCK NASH LP,On Street,Dedicated Lane,Asphalt,Easy,Easy,231,bf38d872-397e-45fd-9ae6-da77b77efc55,4/14/2022 7:08:24 PM,2029.96239300116
+216,NB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,232,0a523097-8e86-4b4c-8597-0bc3cff1dc0f,4/14/2022 7:08:24 PM,1054.74071488807
+217,LIME KILN RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,9d260a16-e599-4505-9cdf-6efe2de7b651,4/1/2021 9:07:09 PM,1831.6163099649
+218,THORPE LN,On Street,Sharrow,Asphalt,Difficult,Difficult,,a1a8e0ed-d2bb-4de1-895f-3ffe2bacf13a,,351.326855714747
+219,WONDER WORLD DR,On Street,None,Asphalt,Intermediate,Intermediate,,3a73432b-4af3-47a0-b5c0-e729aac5bc74,,2449.12115118027
+220,POST RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,237,ee1c1ca4-1877-49bd-8977-21ecec7ae3e0,4/14/2022 7:08:24 PM,1496.93899654787
+221,N MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,53c739ff-7ca0-4c0d-bf8a-f79a15a31b07,,89.9461520940542
+222,E MCCARTY LN,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,f6c1df43-2476-43f2-92a4-cfd696f4ee42,4/1/2021 9:07:09 PM,2565.08427119153
+223,PALOMINO LN,On Street,None,Asphalt,Easy,Easy,,5c0ecb04-476d-4ba2-9164-57c9d6189e21,,1497.03673905983
+224,E MCCARTY LN,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,ae511460-2af5-4e0a-b9fa-8652b28fb816,4/1/2021 9:07:09 PM,821.246773879442
+225,E DE ZAVALA DR,On Street,None,Asphalt,Easy,Easy,242,d5f6e56e-7747-4847-ab1d-3bf490b8ccc2,4/14/2022 7:08:24 PM,2348.87390745523
+226,TXSTATE,Off Road,Shared Use Path,Other,NA,,24 ft wide path made with pavers at TxState,2ac7ef0d-5fcd-4f6d-a25a-b786ce052019,7/17/2018 8:09:35 PM,589.790971461182
+227,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,245,bb5aa63c-8ab6-489c-ba55-40318663e8be,4/14/2022 7:08:24 PM,442.466100262006
+228,STAGECOACH TRL,On Street,None,Asphalt,Easy,Easy,,7531f2eb-3881-4af2-a361-639e143b99f5,,1178.489787871
+229,OLD RANCH ROAD 12,On Street,None,Asphalt,Intermediate,Intermediate,,0e68f4f9-3d35-46e4-bc21-d20e119a5b2c,,1377.71695530399
+230,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,248,7948228a-8681-4cc7-9563-fd37f946f909,4/14/2022 7:08:24 PM,623.397174724017
+231,AQUARENA SPRINGS DR,On Street,None,Asphalt,Easy,Easy,,bff7d8bc-ed6a-44b5-b0f0-eeeb4cf6c686,,392.286734804233
+232,S C M ALLEN PKWY,On Street,Dedicated Lane,Asphalt,Easy,Easy,250,6e5544cf-719a-4254-b56a-2d7e55c592ed,4/14/2022 7:08:24 PM,656.924117127742
+233,OLD RANCH ROAD 12,On Street,None,Asphalt,Intermediate,Intermediate,,4f245f91-649c-4202-8080-df29511133c9,,630.015947149188
+234,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,508579f1-e14f-4684-8134-d58990717603,,214.971815658233
+235,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,,b9ee728f-f052-4871-bd15-c21276330cb6,,178.543332105864
+236,OLD RANCH ROAD 12,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,254728bd-1a33-419a-bf4e-8265eabffb27,4/1/2021 9:07:09 PM,3151.60023109256
+237,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,256,6f189393-0af9-472c-93da-eb77cc1b99db,4/14/2022 7:08:24 PM,1194.75216831302
+238,AQUARENA SPRINGS DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,257,3c951f4b-efaa-4892-a23d-5d94a166ddb9,4/14/2022 7:08:24 PM,3953.51371173808
+239,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,258,5ac105c7-5413-4700-9473-036723441f70,4/14/2022 7:08:24 PM,467.864205303001
+240,E HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,259,3462bf67-f6e9-4720-b8d3-842ccf138537,4/14/2022 7:08:24 PM,326.648915479091
+241,KNOX ST,On Street,None,Asphalt,Easy,Easy,,0c088553-14bd-46d5-a857-1fe6789d8db7,,234.596565551256
+242,W SAN ANTONIO ST,On Street,Sharrow,Asphalt,Easy,Easy,,386ec482-3a21-48bf-9f6a-ba0631834bf9,,182.634856278126
+243,AQUARENA SPRINGS DR,On Street,None,Asphalt,Easy,Easy,,93097937-8019-4002-90b5-a53793bfcdfa,,126.064174865509
+244,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,263,10c2ade4-3363-4ed2-9985-4950b520ef09,4/14/2022 7:08:24 PM,214.583298834113
+245,JOWERS,On Street,None,Asphalt,Easy,Easy,,520e7a3d-2ef1-48e5-a111-5d7454ead139,,1559.67363284568
+246,FOXTAIL RUN,On Street,Sharrow,Asphalt,Easy,Easy,,31a5e5d6-6287-42a2-9ba6-db1b47b632ce,3/7/2022 8:44:36 PM,708.277495172734
+247,PARKER DR,On Street,None,Asphalt,Easy,Easy,266,f7dbe198-d622-4dab-8cab-95f20c9bd93e,4/14/2022 7:08:24 PM,752.177452542205
+248,HARRIS HILL RD,On Street,None,Asphalt,Easy,Easy,,37472b64-55de-4d53-95c9-b99beb2ccf13,,3954.33869672064
+249,CRADDOCK AVE,On Street,None,Asphalt,Easy,Easy,269,5b457edb-d1e1-4d22-a216-b8f1336cd3be,4/14/2022 7:08:24 PM,742.865810068393
+250,COUNTRY ESTATES DR,On Street,None,Asphalt,Easy,Easy,,8f47f1ee-a1d8-4495-8b11-bf2421f4ed03,,1581.31421343759
+251,HUGHSON DR,Wide Shoulder,None,Asphalt,Easy,Easy,271,a6b36020-d424-4df7-a07d-565eb6a22fbe,4/14/2022 7:08:24 PM,221.760797685725
+252,ALLEN ST,On Street,None,Asphalt,Easy,Easy,272,a78607ab-47d0-444d-a3d2-69c9a3078648,4/14/2022 7:08:24 PM,361.635470268956
+253,S STAGECOACH TRL,Wide Shoulder,None,Asphalt,Easy,Easy,"FY19-15106 removed bike lanes, also 2021 aerial ",35e2b016-eea0-4065-be14-109b2c62aa0c,4/1/2021 9:07:09 PM,740.175350415064
+254,CHESTNUT ST,On Street,Sharrow,Asphalt,Easy,Easy,274,9463512c-3bd9-4f8a-8034-f1c8aa233cd1,4/14/2022 7:08:26 PM,381.161140608807
+255,THORPE LN,On Street,Sharrow,Asphalt,Difficult,Difficult,,a2ee6287-fc71-4d60-8245-3cee624ac0c2,,503.380648725636
+256,BUGG LN,On Street,None,Asphalt,Easy,Easy,276,bded2bf3-abaa-45a7-8344-d2e675e7fc20,4/14/2022 7:08:24 PM,372.708600855172
+257,S CM ALLEN PKWY,On Street,Dedicated Lane,Asphalt,Easy,Easy,277,35ea8266-81a6-4039-9f5f-6dbe0ea52b01,4/14/2022 7:08:24 PM,408.231925582097
+258,W MLK DR,On Street,None,Asphalt,Easy,Easy,,d7daa0a0-cce4-40bf-8060-f70dbe893b2a,,200.254862657045
+259,ROOSEVELT ST,On Street,None,Asphalt,Easy,Easy,,3a679134-5f16-4ddd-869e-b6b9c2ebd718,,235.856665559876
+260,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,,38b13461-4ed9-4e6d-a571-a5c467f942b3,,139.310840504015
+261,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,283,946c8c96-21da-4915-893e-7c829b9204e1,4/14/2022 7:08:24 PM,866.29610601386
+262,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,284,cb228dd2-3323-4477-9791-089c024b4aa2,4/14/2022 7:08:24 PM,308.327124656666
+263,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,285,25a11e22-c3d7-4f5b-bd40-40e740cb0e39,4/14/2022 7:08:25 PM,397.395268642681
+264,CHARLES AUSTIN DR,On Street,Sharrow,Asphalt,Easy,Easy,,75252f4e-d2cb-4554-b289-a57fc22d8488,,554.22413758741
+265,AQUARENA SPRINGS DR (UNDER BRIDGE),Off Road,Shared Use Path,Concrete,NA,,287,7c376098-7ac3-404a-8bcd-1a3a8d9a88a7,4/14/2022 7:08:25 PM,1773.49952408932
+266,UHLAND RD,On Street,None,Asphalt,Easy,Easy,,4723cd9b-3f5a-48e3-806c-b5a1a44e98bf,,270.775592272723
+267,CAPE RD,On Street,None,Asphalt,Intermediate,Intermediate,,f04ad000-639b-4caf-8f97-eba42def0c84,,2872.23265785057
+268,SCOTT ST,On Street,None,Asphalt,Easy,Easy,,718a6fc0-ed8e-44dc-bcc9-d47f5872e4cc,,586.566454347496
+269,POST RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,291,8eae1735-8f8f-493c-b0ac-f3f25180997e,4/14/2022 7:08:25 PM,259.094474789736
+270,GIRARD AVE,On Street,None,Asphalt,Easy,Easy,292,5d40bd7b-3cf3-41b7-936a-93c1a00fc8d5,4/14/2022 7:08:25 PM,433.010447421492
+271,MILL ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,293,4c31913b-0ac6-448e-98f7-13b38d12d59f,4/14/2022 7:08:25 PM,787.982392939286
+272,RIO VISTA PARK,Off Road,Shared Use Path,Concrete,NA,,294,c1885653-53eb-4922-8d2a-0a215b91e1fa,4/14/2022 7:08:25 PM,1010.29756680992
+273,OLD RANCH ROAD 12,On Street,None,Asphalt,Difficult,Difficult,,3383d509-0ded-48a2-b338-c13c19cb606b,,322.223163449386
+274,RIVERWALK DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,296,1f3e10fd-c982-4c0f-bb95-61e7ca4bd36a,4/14/2022 7:08:25 PM,1998.14225598529
+275,DEL SOL DR,On Street,None,Asphalt,Easy,Easy,,cc0d8952-01a9-4058-bcbd-889dda9dcab0,,182.187502431473
+276,MILL ST,On Street,Sharrow,Asphalt,Easy,Easy,298,4cbac6af-59ee-484a-858d-13859cdee8f3,4/14/2022 7:08:25 PM,373.254735609696
+277,OLD MARTINDALE RD,On Street,None,Asphalt,Intermediate,Intermediate,,bf2fef0c-40b6-45b2-b7aa-4c7366d8a918,,1269.85571259092
+278,HWY 123,On Street,None,Asphalt,Difficult,Difficult,,b73c22b2-bf89-43e1-ae5a-d6f697fe9d99,,489.237718787261
+279,OLD RANCH ROAD 12,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,99b7f94d-0d64-47bd-82eb-8e1b601e8187,4/1/2021 9:07:09 PM,574.151636502205
+280,LOVE ST,On Street,None,Asphalt,Easy,Easy,,648a17a3-ed53-4ffa-a9af-ead5d0b5dd4f,,191.540271250618
+281,E HUTCHISON ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,303,828aa065-5c31-4b84-bcf9-971bade2a272,4/14/2022 7:08:25 PM,210.331531770482
+282,BUGG LN,On Street,None,Asphalt,Easy,Easy,304,1504d851-a821-415b-95f9-ee08c9bd3638,4/14/2022 7:08:25 PM,453.877880587042
+283,E SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,305,a09b715c-4a90-41ab-8737-34e764380a25,4/14/2022 7:08:25 PM,213.945343356433
+284,AQUARENA SPRINGS DR (UNDER BRIDGE),Off Road,Shared Use Path,Concrete,NA,NA,306,45902524-c0ff-4541-babc-da94159e5722,4/14/2022 7:08:25 PM,1692.17054669698
+285,ALAMO ST,On Street,Sharrow,Asphalt,Easy,Easy,307,ea46b9dc-87da-4e1e-91e2-37edbf05f825,4/14/2022 7:08:26 PM,265.297786904327
+286,N MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,2538c9db-eb83-44c8-9cc4-b081dcff1914,,185.766111755927
+287,PROSPECT ST,On Street,None,Asphalt,Easy,Easy,,e371e25b-d325-4a42-a588-6b715b1405e9,,239.124238535518
+288,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,310,20d61c8c-173f-4b23-bf9b-f42d58440d14,4/14/2022 7:08:25 PM,372.673829854603
+289,N COMANCHE ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,311,5dfe05ea-a7c0-41c9-bf5a-d8f82a9fb853,4/14/2022 7:08:25 PM,329.269769816337
+290,WARDEN LN,On Street,None,Asphalt,Easy,Easy,313,c441214c-725f-4110-aeb6-af9631bd9dce,4/14/2022 7:08:25 PM,608.79906514116
+291,YARRINGTON RD,On Street,None,Asphalt,Easy,Easy,,076ea8c2-f04d-490c-a6c0-62a4f1e76461,,7053.72584700431
+292,ALLEN ST,On Street,None,Asphalt,Easy,Easy,315,35dc60cf-06a8-4fc3-900f-57f18d2efe00,4/14/2022 7:08:25 PM,1018.73966364725
+293,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,feb93352-dc6b-45f7-a6b5-f6da1285f134,,775.785420975241
+294,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,750b931f-c153-4735-ae6c-a127c943a7ff,,689.402386559301
+295,CHEATHAM ST,On Street,Sharrow,Asphalt,Easy,Easy,,c010221b-f3a8-42a3-8cdc-de77cfbc4517,,323.990778413129
+296,BROADWAY ST,On Street,None,Asphalt,Easy,Easy,319,6010f5ea-e648-4a3d-b7a4-654f5e966b8d,4/14/2022 7:08:25 PM,1146.80133000783
+297,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,320,2f4fc8c2-bc1f-407c-8a6f-009795e795c4,4/14/2022 7:08:25 PM,416.961498655541
+298,LAUREL RDG,On Street,None,Asphalt,Difficult,Difficult,321,ca44355f-f7b5-4bdc-a912-08f9a3d7885b,4/14/2022 7:08:25 PM,1129.55302210127
+299,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,322,35ec0e28-2091-4fa6-990c-0cc535f12c48,4/14/2022 7:08:25 PM,306.169822316071
+300,S OLD BASTROP HWY,On Street,None,Asphalt,Intermediate,Intermediate,,6ed12a2d-a345-43f8-b812-f7e58ea9f7a4,,3499.67887417432
+301,N MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,0004fcc9-7621-48aa-b0bd-30d0167e125d,,443.255185811037
+302,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,325,e79d125b-9602-4820-b828-ecee7dabd93d,4/14/2022 7:08:25 PM,537.132784678584
+303,CRYSTAL RIVER PKWY,On Street,None,Asphalt,Easy,Easy,326,7e3ae582-7301-4f5c-9226-7f094090147a,4/14/2022 7:08:25 PM,609.805686359443
+304,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,a0d293c0-ab5f-4569-9773-896205569ca2,,319.444588216226
+305,W MLK DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,328,2c474f98-3a07-46de-a1ef-6c67fb8ff474,4/14/2022 7:08:25 PM,186.95995724576
+306,E MCCARTY LN,Off Road,Shared Use Path,Concrete,NA,NA,329,dc3774fd-43c3-476f-ab61-f9ffa74602d2,4/14/2022 7:08:25 PM,6211.51034287145
+307,W HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,,dc05d1cd-2916-4554-a588-9f9dedc7f0bd,,114.883457894179
+308,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,332,bdfb1a74-5d66-4d71-84b4-bbc3b3ee9d24,4/14/2022 7:08:25 PM,311.092455118349
+309,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,333,4d9243d9-178e-4d0f-96f6-a0dfad33b19e,4/14/2022 7:08:25 PM,347.195451956819
+310,JACKMAN ST,On Street,None,Asphalt,Easy,Easy,,a23c3e4f-9929-45d1-870a-2e9ea8212871,,461.052358534402
+311,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,,8c2e93dc-7104-496b-b46a-e1d6605e09f0,,363.320576870452
+312,HARRIS HILL RD,On Street,None,Asphalt,Easy,Easy,,ee7a9bb2-b873-4ce6-8aee-07f47c457767,,5999.42292226163
+313,PALOMINO LN,On Street,None,Asphalt,Easy,Easy,,d722575e-4b37-4404-a101-099ee515a9b8,,2683.22880216284
+314,CITY PARK,Off Road,Shared Use Path,Crushed Granite,NA,,338,ba90d056-c1e0-411f-bda3-f7c0de5d6e34,4/14/2022 7:08:25 PM,307.520254865045
+315,QUAIL CREEK DR,On Street,None,Asphalt,Easy,Easy,339,7f9095ad-a316-499d-a546-4f05c881e785,4/14/2022 7:08:25 PM,457.615662525771
+316,GUNNISON DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,340,79b6c138-ecee-41d1-a36b-835b973de874,4/14/2022 7:08:25 PM,600.303758890256
+317,W HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,342,4c22dafe-92cd-43e1-821d-5b551a5c24d1,4/14/2022 7:08:25 PM,457.526180408503
+318,PROSPECT ST,On Street,None,Asphalt,Easy,Easy,,438f6349-ae51-4954-b94e-35ee1c34ac05,,465.625285129573
+319,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,b19fc683-3f12-4690-b375-abefd6a61e8e,4/1/2021 9:07:09 PM,1280.27424163486
+320,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,,25d2df33-2cef-4998-8ad6-e83ce879e45f,,367.042860043355
+321,S EDWARD GARY ST,On Street,None,Asphalt,Easy,Easy,,659ccd6c-affe-44d6-829f-37e482feb1ef,,237.476048980034
+322,W HUTCHISON ST,On Street,None,Asphalt,Easy,Easy,348,9f7b30c4-5916-413b-b656-1c3cb68f56d0,4/14/2022 7:08:25 PM,552.651197612895
+323,W HOPKINS ST,On Street,None,Asphalt,Easy,Easy,,4db027df-398a-4b2a-bc18-89ce3c6e4332,,143.904492672542
+324,W BLUEBONNET DR,On Street,None,Asphalt,Easy,Easy,350,fcb35f70-d42f-48c8-a723-49a258457eaa,4/14/2022 7:08:25 PM,521.380999779157
+325,S MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,2b098221-fce9-4a3c-8d50-71930ebc37cf,,300.344784077141
+326,N COMANCHE ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,353,3db8dae7-b6c5-47a8-8ff2-6800e7962393,4/14/2022 7:08:25 PM,308.76291314199
+327,MILL ST,On Street,Sharrow,Asphalt,Easy,Easy,,38481475-95d6-44fa-be1a-fee62d34eb02,,322.249703808734
+328,I-35 CROSSING (AQUARENA SPRINGS),Off Road,Shared Use Path,Concrete,NA,NA,355,b8e68d9e-4164-4959-9e0c-d751fc1472c4,4/14/2022 7:08:25 PM,1202.02430064819
+329,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,e89b3e39-b0e4-439d-a7c7-8e752f3da57f,4/1/2021 9:07:09 PM,1680.83098776266
+330,SHETLAND  ,On Street,None,Asphalt,Easy,Easy,,3c9cdd2b-11fa-440a-999c-8155a9735bec,,486.555699557731
+331,STAGECOACH TRL,On Street,None,Asphalt,Easy,Easy,358,24b02891-94ed-44e0-82ed-c7faa936be6b,4/14/2022 7:08:25 PM,1549.59683277111
+332,RIVERSIDE DR,On Street,None,Asphalt,Easy,Easy,,25c59fd7-8ee2-4536-96f3-db103fdf74b7,7/6/2018 7:39:34 PM,826.448375970652
+333,GUADALUPE ST,Off Road,Shared Use Path,Concrete,NA,,10 ft wide,1c22b4e8-807d-41b4-8f36-09476ca60dda,7/17/2018 9:23:15 PM,392.123520795525
+334,CHEATHAM ST,On Street,Sharrow,Asphalt,Easy,Easy,,147bf858-78b7-4067-814a-2ba63c605a7b,,565.734729084654
+335,MILL ST,On Street,Sharrow,Asphalt,Easy,Easy,363,3cb08d41-df8a-4fac-80ad-57def71687c0,4/14/2022 7:08:25 PM,346.879613092957
+336,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,,a8c75622-a803-4c96-ac52-a637efea0f0a,,720.791109018696
+337,QUAIL CREEK DR,On Street,None,Asphalt,Easy,Easy,365,e582efc7-4e7d-4de4-8e2c-2fbad3e825fa,4/14/2022 7:08:25 PM,387.282734977831
+338,W WONDER WORLD DR,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,ac5cceb3-e843-4b11-a960-cf7064f9e49d,4/1/2021 9:07:09 PM,8422.39055600116
+339,YARRINGTON RD,On Street,None,Asphalt,Easy,Easy,,d68a00c6-c60a-4cdc-acc7-d29ae10e08b8,,1968.27598107928
+340,AQUARENA SPRINGS DR,On Street,None,Asphalt,Easy,Easy,,6a552e27-2f8c-4a89-a93b-7a1b858a7b5f,,945.520210871729
+341,ALABAMA ST,On Street,None,Asphalt,Easy,Easy,,4a8ddd2e-0b20-4a3a-a346-564d3ea383a7,,345.362997368742
+342,W MLK DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,371,bd4f59b0-cf23-4a21-a240-56247606682d,4/14/2022 7:08:25 PM,172.148973273692
+343,OLD RANCH ROAD 12,On Street,None,Asphalt,Difficult,Difficult,,7a646f70-3542-49d6-8b17-f7defcfac890,,229.209253529133
+344,COUNTRY ESTATES DR,On Street,None,Asphalt,Easy,Easy,,1afc8734-6d3b-4698-b55b-2ca844d4e2a4,,1649.85803666117
+345,GIRARD AVE,On Street,None,Asphalt,Easy,Easy,374,687cd7b7-60ec-4fbf-9c8c-0c038142449a,4/14/2022 7:08:25 PM,391.269033777927
+346,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,,da770bb0-74e4-4fb1-a7d5-f156ee591479,,398.556281602121
+347,CHEATHAM ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,376,3db0e30f-afd5-4acb-a06b-697ca8e8ac75,4/14/2022 7:08:25 PM,547.841017254531
+348,W SAN ANTONIO ST,On Street,Sharrow,Asphalt,Easy,Easy,,6e12284c-e6ba-4b9c-9995-ab1cac391647,,283.539365987068
+349,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,e0605966-7bcb-4039-b6c9-2131c3bf4e58,,308.183311221269
+350,MCKIE ST,On Street,None,Asphalt,Easy,Easy,379,794dba67-7604-45f6-9579-5f4b96fbd22c,4/14/2022 7:08:25 PM,245.398524682448
+351,PATTON ST,On Street,None,Asphalt,Easy,Easy,,82fcd2d7-b443-4bdc-af70-cea26ffb1c9d,,333.746613146077
+352,CHEATHAM ST,On Street,None,Asphalt,Easy,Easy,,2a216934-e84e-4039-b1cf-ffde28c0d829,,9.77668843202607
+353,TXSTATE,Off Road,Shared Use Path,Other,NA,NA,24 ft wide path made with pavers at TxState,ae7afc76-52e5-4767-8a25-244fcfbb20f1,7/17/2018 8:06:40 PM,832.937725100153
+354,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,98045a98-d695-45d3-86b0-0289186a7de7,,411.515335630435
+355,CHESTNUT ST,On Street,Sharrow,Asphalt,Easy,Easy,384,f42af514-4652-4bfb-b8b6-00e70694d5a4,4/14/2022 7:08:26 PM,82.375963557128
+356,THORPE LN,On Street,Sharrow,Asphalt,Difficult,Difficult,,03973073-aa10-43a0-95cb-477fb2170acb,,537.71829267972
+357,W MLK DR,On Street,None,Asphalt,Easy,Easy,,b31938e1-af86-469d-9105-e5364f534dbb,,642.851223240163
+358,HUNTERS HILL DR,On Street,Sharrow,Asphalt,Easy,Easy,387,6b1a2a46-0852-44db-9055-5fc40a3313d6,4/14/2022 7:08:26 PM,512.867648232492
+359,W SIERRA CIR,On Street,Sharrow,Asphalt,Easy,Easy,388,cc6eebe0-cde9-402a-9d5e-59a2532174d6,4/14/2022 7:08:26 PM,711.324331210043
+360,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,390,dc9664ac-2111-490a-87c3-924094820b2b,4/14/2022 7:08:25 PM,431.689940335567
+361,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,652ee5a7-bbad-4fc9-8f94-fc5a68b64c55,,102.690199832298
+362,FOXTAIL RUN,On Street,Sharrow,Asphalt,Easy,Easy,392,05f25f96-e230-45be-9802-2daaf892e33a,4/14/2022 7:08:26 PM,812.628669501179
+363,PATTON ST,On Street,None,Asphalt,Easy,Easy,,c070cc2d-092c-4ddf-8d23-e28ff4c1770c,,516.04962572522
+364,MCKIE ST,On Street,None,Asphalt,Easy,Easy,,84b13d52-f461-4501-a0e4-566acd3f91b5,,73.740007151733
+365,VICTORY GARDENS,Off Road,Park Trail,Concrete,NA,,396,50d111b4-5d90-4b9b-a413-aaf0e7efe9b1,4/14/2022 7:08:25 PM,1015.95089401349
+366,ROGERS ST,On Street,None,Asphalt,Easy,Easy,397,3e67d7c4-b492-45fa-af1d-677652ee069b,4/14/2022 7:08:25 PM,201.556504507877
+367,BELMONT DR,On Street,None,Asphalt,Easy,Easy,398,7ed96e1c-1014-434c-b8b4-2d2e5dbb22d9,4/14/2022 7:08:25 PM,756.157841269859
+368,FOREST DR,On Street,None,Asphalt,Easy,Easy,399,392572c8-8418-4b00-9d55-b69e981427bd,4/14/2022 7:08:25 PM,502.234467842489
+369,SAN MARCOS PKWY,On Street,Dedicated Lane,Asphalt,Easy,Easy,401,525e97a8-1124-4f95-a00f-2bd94ce6069f,4/14/2022 7:08:25 PM,785.886124605534
+370,UHLAND RD,On Street,None,Asphalt,Easy,Easy,402,436318c7-e412-4b4a-809e-a240ccac725a,4/14/2022 7:08:25 PM,367.041187146316
+371,HARRIS HILL RD,On Street,None,Asphalt,Easy,Easy,,d7b4b857-868d-4a3a-b5a7-2fd4385efdbd,,911.93313357517
+372,PROSPECT ST,On Street,None,Asphalt,Easy,Easy,,1d7f8a61-6bfd-404f-9a5b-402f8d0b7d4b,,408.212796815189
+373,W HUTCHISON ST,On Street,None,Asphalt,Easy,Easy,406,97aa34ee-8da6-4bef-b5fe-77dfdbac5867,4/14/2022 7:08:25 PM,432.67058443913
+374,S OLD BASTROP HWY,On Street,Dedicated Lane,Asphalt,Easy,Easy,407,5d69c3df-72d3-42d6-ad70-bfb7bb53e854,4/14/2022 7:08:25 PM,4036.18924724322
+375,OLD RANCH ROAD 12,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,021ac515-d28a-4256-af87-4e0d91a5095b,4/1/2021 9:07:09 PM,2584.54861135708
+376,POST RD,On Street,None,Asphalt,Intermediate,Intermediate,,fcfb7b10-dba4-49e5-8bdb-b951c4dbe3be,,3168.49714496533
+377,E HUTCHISON ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,410,af65d0a6-5dec-4bef-8ee2-1bf2dc75d31d,4/14/2022 7:08:25 PM,211.629299596016
+378,E SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,412,e4b4440d-7774-4228-a8d0-5feac4213c78,4/14/2022 7:08:25 PM,217.310882645921
+379,CENTERPOINT RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,b24e3bc5-e0c1-458a-86c3-754085870715,4/1/2021 9:07:09 PM,435.170360123676
+380,HUNTER RD,On Street,None,Asphalt,Easy,Easy,,494a35ca-b86b-4de6-ae29-1002b9faddd3,,131.657547518879
+381,PERKINS ST,On Street,None,Asphalt,Easy,Easy,415,b8e65aa7-946f-4800-96d0-bb6f5f8c62a8,4/14/2022 7:08:25 PM,877.471380478763
+382,CAMARO WAY,On Street,Sharrow,Asphalt,Easy,Easy,417,0904ac20-98a8-4d43-83e1-702d5b33d719,4/14/2022 7:08:26 PM,380.165741952742
+383,HUGHSON DR,On Street,None,Asphalt,Easy,Easy,,d5488ce5-20ac-4f55-8a36-dce2a2474434,,292.067588412986
+384,ELLIS ST,On Street,None,Asphalt,Easy,Easy,419,4f9be000-0c60-469e-b178-9559439e4720,4/14/2022 7:08:25 PM,790.188440320359
+385,FOXTAIL RUN,On Street,Sharrow,Asphalt,Easy,Easy,420,8ab106e8-d2cf-4b54-96d7-b065675d34cc,4/14/2022 7:08:26 PM,864.616937816381
+386,LINDA DR,On Street,None,Asphalt,Easy,Easy,421,e8320365-ba96-440e-9f33-fd1b5ef4046e,4/14/2022 7:08:25 PM,632.465132367886
+387,ROGERS ST,On Street,None,Asphalt,Easy,Easy,,0278f123-5657-46b4-bac2-d7e35edcb927,,62.5654993188205
+388,N COMANCHE ST,On Street,None,Asphalt,Easy,Easy,,7ec240b4-d168-4876-ac0a-f6b224fa2560,,412.008551784704
+389,CHUCK NASH LP,On Street,Dedicated Lane,Asphalt,Easy,Easy,425,6c38ee6b-0103-45f3-b4b5-e2f0fbcf8006,4/14/2022 7:08:25 PM,541.93926466252
+390,E HOPKINS ST,On Street,None,Asphalt,Easy,Easy,,42b46291-ccfe-4914-8593-5918ecec2baa,,161.841200584949
+391,PATRICIA DR,On Street,None,Asphalt,Easy,Easy,427,07927a8c-25be-49a0-87bf-d4577fa24097,4/14/2022 7:08:25 PM,560.41550011104
+392,LINDA DR,On Street,None,Asphalt,Easy,Easy,428,4cfc8e95-e1dd-4d87-a8a4-5745734adf8f,4/14/2022 7:08:25 PM,516.624630924383
+393,MCKIE ST,On Street,None,Asphalt,Easy,Easy,,2a94debb-180e-4da6-8944-15bf46131665,,319.452005318734
+394,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,fb9faa46-b6d2-4f81-b708-092a79ac6dc2,,594.176159487112
+395,E MLK DR,On Street,Dedicated and Buffered Lane,Asphalt,Easy,Easy,432,dd6ee694-b02a-4408-b0ca-d1c506986f90,4/14/2022 7:08:25 PM,204.186094697008
+396,TXSTATE,Off Road,Shared Use Path,Other,NA,NA,24 ft wide path made with pavers at TxState,9fc5987b-ec15-4f13-8292-68f079b0c04a,7/17/2018 8:06:04 PM,415.856970636832
+397,S LBJ DR,On Street,Dedicated and Buffered Lane,Asphalt,Easy,Intermediate,434,2da47b6b-aa25-4e38-b0a9-67f8b051efdd,4/14/2022 7:08:25 PM,335.97590710018
+398,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,615b5f32-e7b2-495f-9a5b-1de17af2bdac,,785.603764614357
+399,CHEATHAM ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,436,2712a9fe-b926-40a8-8620-43d5ceae8bbc,4/14/2022 7:08:25 PM,923.432085483792
+400,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,437,1e9533dc-246e-40c1-bf1f-06f6c0adede3,4/14/2022 7:08:25 PM,401.331320752824
+401,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,4b08d948-2a22-4649-b179-30c36b66e758,,24.0378045790431
+402,STAPLES RD,On Street,None,Asphalt,Difficult,Difficult,,f24dab88-365f-4398-9069-999235ddcdd0,,504.539639301204
+403,CHEATHAM ST,On Street,Sharrow,Asphalt,Easy,Easy,,db34f02a-1197-49b2-8e11-db54fdb69c43,,845.45892397792
+404,MILL ST,On Street,Sharrow,Asphalt,Easy,Easy,,c5a90a62-8328-4bec-bd18-770f85b88ec5,,368.772243050441
+405,S LBJ DR,On Street,Dedicated and Buffered Lane,Asphalt,Easy,Intermediate,One Way,85009b47-e368-40f7-b677-fc685748a3e4,3/24/2021 8:48:54 PM,212.246530038718
+406,BROADWAY ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,,e5db36f5-56db-434d-9bcd-c56d5626ec20,,6.75911578975002
+407,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,445,2d56cd4a-f401-46a8-899f-e212b5c953a7,4/14/2022 7:08:25 PM,340.242582042903
+408,RATTLER RD,Off Road,Shared Use Path,Concrete,NA,NA,12 ft wide,7d1c6474-36f6-46bf-a710-349ab3a21cfa,7/17/2018 9:14:21 PM,482.771388188086
+409,RATTLER RD,Wide Shoulder,None,Asphalt,Easy,Easy,,aab5a050-a08e-4ecd-9338-e315a11431c2,4/1/2021 9:07:09 PM,91.5924511335058
+410,STAGECOACH TRL,On Street,None,Asphalt,Easy,Easy,449,9b9e7c89-e891-45f5-8776-866f792bb1b7,4/14/2022 7:08:25 PM,502.869507910604
+411,POST RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,,648b63e1-e49e-40be-b489-736ae550476d,,253.713463661143
+412,UHLAND RD,On Street,None,Asphalt,Easy,Easy,,e0f22899-d819-47f7-81ef-a3f74942f224,,4396.9278354366
+413,HWY 21 UNDERPASS,On Street,None,Asphalt,Intermediate,Intermediate,,9a4daa4e-5504-49e4-98f6-3562e71083a2,,134.152448270212
+414,BROADWAY ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,453,bedfd65e-2db9-462d-ad77-f7528eeeb36b,4/14/2022 7:08:25 PM,423.201412579466
+415,S MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,e108bad0-ec3b-4db4-ad13-5e6f7b3d824b,,305.86421560776
+416,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,,b406fcbe-99af-43bb-94a1-d34e8deab3a7,4/1/2021 8:58:31 PM,202.559458117638
+417,E SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,456,de6cf326-990b-4a4f-bd21-b5b516149b9a,4/14/2022 7:08:25 PM,221.173388544756
+418,RATTLER RD,Wide Shoulder,Dedicated Lane,Asphalt,Easy,Easy,,c488f4ff-d41a-48cf-bc18-cef8dab32dca,3/7/2022 8:17:32 PM,851.216103240424
+419,POST RD,Off Road,Shared Use Path,Concrete,NA,NA,458,d13763b3-50aa-461d-afa0-32a8e46c2e7a,4/14/2022 7:08:25 PM,1020.75222625799
+420,E HUTCHISON ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,459,54379035-45ab-44cb-9276-ec10b48151a3,4/14/2022 7:08:25 PM,211.998913033351
+421,AQUARENA SPRINGS DR,On Street,None,Asphalt,Easy,Easy,,4076c3ba-53b6-4b71-a5e1-b2cbc13de9ea,,274.723805845807
+422,S LBJ DR,On Street,Dedicated and Buffered Lane,Asphalt,Easy,Intermediate,One Way,908ee7a7-b589-45e5-b632-31d6f9be0f74,3/24/2021 8:48:54 PM,391.970888226988
+423,POST RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,463,9819cb5a-b223-4407-84c8-5c1b40c9513b,4/14/2022 7:08:25 PM,512.556340536021
+424,SPRINGTOWN WAY,On Street,Dedicated Lane,Asphalt,Easy,Easy,465,c1d21237-534c-4b2e-babc-0be1f359ad6c,4/14/2022 7:08:25 PM,1424.164476572
+425,W MCCARTY LN,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,117fbfe6-2660-48b1-b9ed-cca4c0c71bf6,4/1/2021 9:07:09 PM,345.054483239609
+426,CHARLES AUSTIN DR,On Street,Sharrow,Asphalt,Easy,Easy,468,e33b68fb-163e-4ae8-a537-ca4698cd2d65,4/14/2022 7:08:25 PM,1246.80570739906
+427,PALOMINO LN,On Street,None,Asphalt,Easy,Easy,,55db6019-28f2-480e-a55f-9581bbfec93e,,1036.06445571773
+428,E HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,,5e83eca5-4672-4595-b940-ed4b0dbcb531,,149.94955005598
+429,QUAIL CREEK DR,On Street,None,Asphalt,Easy,Easy,471,d21a8e3a-3598-49c5-abde-e78befc77249,4/14/2022 7:08:25 PM,435.837426733803
+430,S EDWARD GARY ST,On Street,None,Asphalt,Easy,Easy,472,568fa8e6-710a-4ecd-ac4e-8cc63f6f1a98,4/14/2022 7:08:25 PM,682.811937758485
+431,S OLD STAGECOACH RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,3a838050-c419-480a-a7eb-705e6dd838b9,4/1/2021 9:07:09 PM,5301.49487634705
+432,W SAN ANTONIO ST,On Street,Sharrow,Asphalt,Easy,Easy,,a5c5da29-e603-4447-b323-586c56115b48,,219.049721433864
+433,PATRICIA DR,On Street,None,Asphalt,Easy,Easy,475,0d379a1c-3f4a-4247-8bb7-afb443d93a67,4/14/2022 7:08:25 PM,297.566605123781
+434,E SIERRA CIR,On Street,Sharrow,Asphalt,Easy,Easy,476,1b5162d2-becb-424e-a19e-e700a0cda8f0,4/14/2022 7:08:26 PM,1817.65939343183
+435,KNOX ST,On Street,None,Asphalt,Easy,Easy,,4f1c6d84-a397-4d5d-96b3-f0fec93e7a87,,102.761453041793
+436,OLD SETTLERS DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,478,e3913cda-da03-4f7b-8bf0-8951fb584646,4/14/2022 7:08:25 PM,289.095592019164
+437,LEAH AVE,Off Road,Shared Use Path,Concrete,NA,,480,81140e50-a070-4142-8720-79bf269cd11e,4/14/2022 7:08:25 PM,530.383348012134
+438,S MITCHELL AVE,On Street,None,Asphalt,Easy,Easy,,44de2031-73ea-4b65-aa69-984197e78d6a,,506.52358423739
+439,KNOX ST,On Street,None,Asphalt,Easy,Easy,,6f986a6a-7a6f-4421-9055-2f438e866eb4,,391.534313106924
+440,S OLD BASTROP HWY,On Street,None,Asphalt,Intermediate,Intermediate,,71e038db-c311-4b05-bbe4-ca4d627f696b,,5687.79916847805
+441,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,fc3f1235-ed65-45f0-9448-239305a558bc,,723.983252365435
+442,STURGEON DR,On Street,None,Asphalt,Easy,Easy,485,86dd2aad-b437-4dbc-9f11-7a4e9c0fb927,4/14/2022 7:08:25 PM,528.367071702825
+443,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,ca4af262-bdfd-4da6-a14d-bde4e5e126a4,,357.848528763009
+444,ALAMO ST,On Street,Sharrow,Asphalt,Easy,Easy,487,133b3dc3-49c7-4e61-b5d1-5c27d9539414,4/14/2022 7:08:26 PM,384.563129016521
+445,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,2bab112d-4626-4cf6-948c-cebe42a5f32f,,125.871957778485
+446,STAGECOACH TRL,On Street,None,Asphalt,Easy,Easy,489,fd6a7a79-e38e-48fb-b382-2137583dde1d,4/14/2022 7:08:25 PM,988.428050191976
+447,GIRARD AVE,On Street,None,Asphalt,Easy,Easy,,3eb1aee4-cab8-482d-b23f-861becd84ed3,,298.356900367954
+448,NB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,491,3a5011eb-7940-477e-bd2e-c79ca4ac38d1,4/14/2022 7:08:25 PM,1024.33944408195
+449,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,492,0a53ca73-998a-471e-a030-30f4c20f71b6,4/14/2022 7:08:25 PM,961.784436687082
+450,EB HWY 80 ACCESS,On Street,None,Asphalt,Intermediate,Intermediate,,b35e1c1a-6f36-4f33-a1ec-6818357d3494,,1114.12656743749
+451,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,d3c922b7-c348-4564-ab9f-081886f8a53a,4/1/2021 9:07:09 PM,908.255468898625
+452,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,c07e8b11-a9fe-4118-8cf8-3cd507f70951,,132.071192885888
+453,POST RD,On Street,None,Asphalt,Intermediate,Intermediate,,dbe647bc-e0a4-405c-97f5-2730cc9a01a3,,9556.71728440941
+454,S C M ALLEN PKWY,On Street,Dedicated Lane,Asphalt,Easy,Easy,497,b5acf490-ad1d-4829-b979-158308238951,4/14/2022 7:08:25 PM,1383.69558879554
+455,QUARRY ST,On Street,None,Asphalt,Easy,Easy,,a6706e1e-0665-409f-98d6-45512f5ca308,,1175.36599675949
+456,STAPLES RD,On Street,None,Asphalt,Difficult,Difficult,,c044b045-a252-419f-82a1-4ee442c94afd,,397.904458002672
+457,MUSTANG LN,On Street,None,Asphalt,Easy,Easy,,dfad67a8-51b5-406b-9576-d287c6d4ff09,,3138.93637221323
+458,BUGG LN,On Street,None,Asphalt,Easy,Easy,502,f539c767-27bf-4ffb-8b20-665b27609408,4/14/2022 7:08:25 PM,160.664481319458
+459,VIOLA ST,On Street,None,Asphalt,Easy,Easy,503,2c753f9a-f480-4e3a-a250-c0164113746e,4/14/2022 7:08:25 PM,429.484144488477
+460,MCKIE ST,On Street,None,Asphalt,Easy,Easy,504,44a4df86-2521-47dc-8a18-6db699c9d945,4/14/2022 7:08:25 PM,305.489590645188
+461,W MLK DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,506,1e88f364-b637-4144-b2eb-bd0974267ccd,4/14/2022 7:08:25 PM,334.906914110049
+462,PROSPECT ST,On Street,None,Asphalt,Easy,Easy,,1c199f99-0bce-4699-a1bc-413ca282a49f,,294.4540322117
+463,E DEL SOL DR,On Street,None,Asphalt,Easy,Easy,,288c3fb7-2cd7-4960-a151-6d5c203a8949,,89.5349395411543
+464,CHESTNUT ST,On Street,Sharrow,Asphalt,Easy,Easy,509,2d8ca032-85a8-447c-9488-c42afd4ca5a1,4/14/2022 7:08:26 PM,337.523454667313
+465,CENTERPOINT RD,Wide Shoulder,None,Asphalt,Easy,Easy,,f5f2f29b-29d2-4ccb-b2b2-463e4127d82f,4/1/2021 9:07:09 PM,109.95958501167
+466,EB HWY 80 ACCESS,On Street,None,Asphalt,Intermediate,Intermediate,,5ba85926-04f8-4eaf-998b-75db2e4c5e88,,399.254614397259
+467,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,,337ebbf8-cd82-4ebb-b757-c324834509d8,4/1/2021 8:58:31 PM,153.163306009142
+468,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,513,0a3fe9a1-32d2-4fc5-8da7-0865c8ac5bb1,4/14/2022 7:08:25 PM,284.083333867889
+469,PATRICIA DR,On Street,None,Asphalt,Easy,Easy,514,e312488a-33c4-4508-b609-ddf3e6adbf2f,4/14/2022 7:08:25 PM,157.886514451204
+470,OLD SETTLERS DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,515,db0437b0-0b26-4403-a114-3d5b40da5ad6,4/14/2022 7:08:25 PM,498.077861531328
+471,SB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,,75cc51fa-6e20-470d-9b01-20feed1f1d3e,,1048.49076531331
+472,CENTERPOINT RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,17603998-99f8-4ba7-a771-da9ab04e8702,4/1/2021 9:07:09 PM,2023.63589720176
+473,E HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,518,25d55ee2-c663-4a13-b614-07f33f84ea50,4/14/2022 7:08:25 PM,327.262390206974
+474,PETER GARZA ST,On Street,None,Asphalt,Easy,Easy,519,49f073b6-f831-4235-934e-db168be25da6,4/14/2022 7:08:25 PM,1528.53268939836
+475,S COMANCHE ST,On Street,None,Asphalt,Easy,Easy,,a595a41d-7761-433f-9858-d6d225b3fc0f,,748.989241791513
+476,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,521,b94c43cd-c7da-4743-8f80-3e8e5c4bd127,4/14/2022 7:08:25 PM,196.593522410327
+477,UHLAND RD,On Street,None,Asphalt,Easy,Easy,523,26f9ce48-6779-4db6-bd7d-5ec8dbb4f043,4/14/2022 7:08:25 PM,313.38721350383
+478,KNOX ST,On Street,None,Asphalt,Easy,Easy,,3b4df2e4-0106-4445-9d84-853d7e3ac2d5,,259.887842103804
+479,RIVERSIDE DR,On Street,None,Asphalt,Easy,Easy,,bfb7131d-5b6f-42d0-bfef-b0975106aa35,,430.247817574573
+480,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,527,f36cc79d-2d4b-45a6-9f67-59cb3bd69f82,4/14/2022 7:08:25 PM,205.672806551408
+481,VICTORY GARDENS,Off Road,Park Trail,Concrete,NA,,528,84be96a2-3d9c-4c92-9264-10e3c610ce50,4/14/2022 7:08:25 PM,1613.40067066999
+482,LOVE ST,On Street,None,Asphalt,Easy,Easy,,f1a769b1-883a-4617-a2d7-fb7ef3a9c949,,201.093383799023
+483,OLD RANCH ROAD 12,On Street,None,Asphalt,Difficult,Difficult,,cdb46fcb-645e-4fa0-8d43-16db47ae3c14,,361.571973955931
+484,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,531,7b025dcd-a9e6-4bcc-be88-b73e1ecbec61,4/14/2022 7:08:25 PM,404.622216708861
+485,CITY PARK,Off Road,Park Trail,Concrete,NA,,532,ab47b23b-bd08-402e-8827-e1f0f44a66b7,4/14/2022 7:08:25 PM,336.422493461565
+486,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,,72108afd-6030-420b-92fa-4e816f57f21e,,365.573694590888
+487,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,4b84288e-5f55-460d-87a5-9d5d2c1caa65,,1059.2464377191
+488,E LAUREL LN,On Street,None,Asphalt,Easy,Easy,535,288409ed-142b-4fc4-87cc-d659997aaa05,4/14/2022 7:08:25 PM,329.224378966008
+489,NB C M ALLEN PKWY N,On Street,None,Asphalt,Easy,Easy,536,72b01340-df71-42e5-a794-29768971256c,4/14/2022 7:08:25 PM,517.705224555419
+490,UHLAND RD,On Street,None,Asphalt,Easy,Easy,537,38bff38a-569c-49d4-9466-1ef787d041cc,4/14/2022 7:08:25 PM,523.293823620118
+491,E HUTCHISON ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,538,c5fbeab5-b164-477e-abf9-498613c26b92,4/14/2022 7:08:25 PM,209.348321300737
+492,ALTO ST,On Street,None,Asphalt,Easy,Easy,539,9534704c-e10b-418e-b3b3-000ce7487a64,4/14/2022 7:08:25 PM,385.560874460086
+493,W LAUREL LN,On Street,None,Asphalt,Easy,Easy,540,c15d5994-f454-4dbb-9bfc-a1ae902afdb8,4/14/2022 7:08:25 PM,586.303406557185
+494,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,4da00506-42ab-45bb-b1d9-1df3e6099c68,4/1/2021 9:07:09 PM,1219.51586250616
+495,CHEATHAM ST,On Street,Sharrow,Asphalt,Easy,Easy,,4fe98ada-f332-40a3-bbf0-2711a960a30d,,353.488477278257
+496,HUNTER RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,2f9e39aa-3fb0-408e-b4c0-3e49f2a44bb5,4/1/2021 9:07:09 PM,1680.32393515593
+497,LEAH AVE,Off Road,Shared Use Path,Concrete,NA,,544,9790b5a6-55c3-4b6b-9527-ad729946c1da,4/14/2022 7:08:25 PM,283.154828054104
+498,S LBJ DR,On Street,Dedicated and Buffered Lane,Asphalt,Easy,Intermediate,One Way,45e59104-192e-4ff3-849c-6028e36d297c,3/24/2021 8:48:54 PM,443.211532901743
+499,TELLURIDE ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,546,6c845c5b-64bb-4eb0-9809-eb783fee98d2,4/14/2022 7:08:25 PM,1214.23512879737
+500,MILL ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,547,7442c5e6-65a5-4a01-a053-952a531097cf,4/14/2022 7:08:25 PM,2706.91070118223
+501,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,548,e52ba794-825c-4c97-b9d2-38bb800792c6,4/14/2022 7:08:25 PM,355.277270654834
+502,CENTERPOINT RD,Wide Shoulder,None,Asphalt,Easy,Easy,,a6c0f218-b5d3-4e40-809f-b6ab6ee3671c,4/1/2021 9:07:09 PM,125.286405491727
+503,TRAIL RIDGE PASS,Off Road,Shared Use Path,Concrete,NA,,12 ft wide,2bc5fe50-4b44-41c2-acc9-cfdbd0751085,7/17/2018 9:19:29 PM,2734.54607858435
+504,RIVER RD,On Street,None,Asphalt,Intermediate,Intermediate,,e222e56b-0a5f-48f6-bcb0-c2f5f870df1d,,2236.6554968988
+505,STURGEON DR,On Street,None,Asphalt,Easy,Easy,,35961a61-8ba9-447e-95d5-21b29cc3bf90,,2.44982510872061
+506,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,554,8fc773fb-a783-4883-b635-a38009423a26,4/14/2022 7:08:25 PM,355.009992297833
+507,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,"Mixed facilities, sharrow on one side and bike lane on other.",42d25afd-8204-4b8d-9b5a-96e143dc4600,,140.625141156338
+508,CHESTNUT ST,On Street,Sharrow,Asphalt,Easy,Easy,557,7e3f7eb1-8d3c-4d98-850b-52a68e733707,4/14/2022 7:08:26 PM,430.369912537843
+509,BICENTENNIAL PARK,Off Road,Shared Use Path,Crushed Granite,NA,,Width varies >10 ft ,285995b2-6e0d-40fe-8c95-f74d31f4059e,7/17/2018 4:34:53 PM,792.582513121604
+510,PATRICIA DR,On Street,None,Asphalt,Easy,Easy,559,d121e380-ecac-44b8-bfd3-4022c3ffaf59,4/14/2022 7:08:25 PM,796.109250052217
+511,S STAGECOACH TRL,Wide Shoulder,None,Asphalt,Easy,Easy,560,a638dc35-f723-4084-b2ef-a28181fe41e0,4/14/2022 7:08:25 PM,344.540888318375
+512,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,31a4299d-07b3-44e5-959d-326b463891e6,,286.952793396014
+513,S LBJ DR,On Street,None,Asphalt,Easy,Easy,,c8a2c4cc-1542-42ee-9c60-ebf1139d146d,,376.571703980278
+514,CHESTNUT ST,On Street,Sharrow,Asphalt,Easy,Easy,563,ce71a4fe-a001-473e-a1ef-593ee052d0c3,4/14/2022 7:08:26 PM,343.854127956796
+515,OWENS ST,On Street,Sharrow,Asphalt,Easy,Easy,564,84850633-b97e-4185-9217-53cbcbfd0f6b,4/14/2022 7:08:26 PM,628.03139879475
+516,CRYSTAL RIVER PKWY,On Street,None,Asphalt,Easy,Easy,565,c3cacbf4-e425-4f2d-a08a-b53f5463070a,4/14/2022 7:08:25 PM,420.11423757466
+517,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,567,571581f6-0deb-45e8-9062-5fd570e7013e,4/14/2022 7:08:25 PM,505.25705563381
+518,W MLK DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,568,3824914a-52bb-4fd1-a5d7-4111ecdbb612,4/14/2022 7:08:25 PM,185.610934885964
+519,WONDER WORLD DR,On Street,None,Asphalt,Difficult,Difficult,,af127cfd-0c3e-43d0-a543-6da9a1cec792,,2710.58771131341
+520,N OLD BASTROP HWY,On Street,None,Asphalt,Intermediate,Intermediate,,524d25fd-7606-4c59-b2de-7286ba6cbf19,,388.544773783727
+521,SCOTT ST,On Street,None,Asphalt,Easy,Easy,,8c662403-3d34-40a5-b358-f876a223f19a,,298.572761258041
+522,BUGG LN,On Street,None,Asphalt,Easy,Easy,572,0e55bead-77ef-465a-a2ce-19db20c53290,4/14/2022 7:08:25 PM,443.068954399455
+523,PATRICIA DR,On Street,None,Asphalt,Easy,Easy,573,206c3aea-0061-455f-b17e-c804a91850d3,4/14/2022 7:08:25 PM,155.492985473368
+524,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,ee7f6c58-b969-4e7b-a934-c75c3fcaa6dd,,424.46987750755
+525,E SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,575,c135ccd4-b7e5-47aa-b456-02dff752bc2d,4/14/2022 7:08:25 PM,235.518081852439
+526,CHESTNUT ST,On Street,Sharrow,Asphalt,Easy,Easy,576,d550eb30-8558-4c89-a18e-ee72d423e24b,4/14/2022 7:08:26 PM,420.74845463478
+527,JACKMAN ST,On Street,None,Asphalt,Easy,Easy,,991fa945-209e-4120-a27e-0a738c570e57,,407.045029786429
+528,W DE ZAVALA DR,On Street,None,Asphalt,Easy,Easy,578,e9982fc2-d719-42c6-a6b4-237891dc4a88,4/14/2022 7:08:25 PM,209.652334225134
+529,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,579,8f719619-1b1d-4044-8f2b-96c1a1b16761,4/14/2022 7:08:25 PM,196.852950913061
+530,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,580,c140f7f9-a5d3-4fc1-b634-d00431778cc5,4/14/2022 7:08:25 PM,920.161282276935
+531,CM ALLEN PKWY,On Street,None,Asphalt,Easy,Easy,,6bd643da-826e-412a-96e6-dfc22785df85,,479.804536672157
+532,S GUADALUPE ST,On Street,None,Asphalt,Difficult,Difficult,,da5cfcae-6499-483e-83ea-7971a880aeb8,,560.600452343576
+533,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,,8fd8d546-24e9-4f7d-a4b1-a571a53eedfa,4/1/2021 8:58:31 PM,66.0448051701379
+534,BARBARA DR,On Street,None,Asphalt,Easy,Easy,584,f9387ff5-943b-428d-bc22-b0a916d03aee,4/14/2022 7:08:25 PM,465.406912267042
+535,SAN MARCOS PLAZA PARK,On Street,None,Asphalt,Easy,Easy,,3fb13aba-beb9-4733-ae29-763319f1b988,,253.372003737629
+536,OLD SETTLERS DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,586,c957066f-7fca-4993-a611-37f9cb809488,4/14/2022 7:08:25 PM,223.561340439097
+537,S C M ALLEN PKWY,On Street,Dedicated Lane,Asphalt,Easy,Easy,587,0c87f27d-5d7b-4162-91d9-0a9153d0a561,4/14/2022 7:08:25 PM,320.054094587187
+538,GIRARD AVE,On Street,None,Asphalt,Easy,Easy,589,67f6d98e-2d34-4423-88a8-bcda646174a4,4/14/2022 7:08:25 PM,358.347933935394
+539,W MLK DR,On Street,Dedicated Lane,Asphalt,Easy,Easy,590,7b36d5ca-5c15-4224-9001-eda867c6499b,4/14/2022 7:08:25 PM,126.082989471976
+540,LIME KILN RD,On Street,None,Asphalt,Intermediate,Intermediate,,7bae6e0d-583e-4946-bcdf-b32af0755777,,1053.69977318911
+541,BROADWAY ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,592,8b92b963-1ae0-41e4-882b-9cfb3f404a0a,4/14/2022 7:08:25 PM,307.916944437749
+542,LEAH AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,593,a5ba6e80-5f04-4594-a729-74cb460c15ff,4/14/2022 7:08:25 PM,868.945509742131
+543,VICTORY GARDENS,Off Road,Park Trail,Concrete,NA,,594,7914a239-a16d-4b36-a14e-7009ca6148db,4/14/2022 7:08:25 PM,114.380175184037
+544,STAPLES RD,On Street,None,Asphalt,Difficult,Difficult,,656f98dd-52e9-4a56-b1ec-6f1323e2becd,,763.582004132087
+545,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,596,ebd0a7d9-df1e-4751-9fb2-99333c17b3b3,4/14/2022 7:08:25 PM,149.406181326682
+546,N COMANCHE ST,On Street,None,Asphalt,Easy,Easy,,c07485f9-2c43-4970-855e-10b5ce55c4d8,,328.482126692869
+547,S GUADALUPE ST,On Street,None,Asphalt,Easy,Easy,,82f821dd-dfe5-4889-a42b-3da18241343c,,209.621570617384
+548,UHLAND RD,On Street,None,Asphalt,Easy,Easy,600,f0749597-0635-4b38-81e6-eb548c125585,4/14/2022 7:08:25 PM,359.975191735866
+549,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,f87e4c67-2280-4de8-8568-480bf9340ad3,,206.777643034126
+550,PALOMINO LN,On Street,None,Asphalt,Easy,Easy,,99a522b6-d661-4686-9a5e-cbd549a96969,,2453.21906584744
+551,RAMSAY ST,On Street,None,Asphalt,Easy,Easy,603,61d3cadd-bfdb-4c79-bcad-330f8bf0358b,4/14/2022 7:08:25 PM,282.549547726771
+552,PERKINS ST,On Street,None,Asphalt,Easy,Easy,604,9898858f-8d54-40fb-99c5-ec0a7276862b,4/14/2022 7:08:25 PM,398.211991895653
+553,HWY 80,On Street,None,Asphalt,Intermediate,Intermediate,,cbf105ba-1ed6-4f57-9d4f-39b6a0ac535b,,1068.49916560311
+554,W WONDER WORLD DR,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,606,62f52829-6a42-4528-aea1-ca928e115084,4/14/2022 7:08:25 PM,6376.65307063328
+555,CAPE RD,On Street,None,Asphalt,Easy,Easy,,94ba601b-80e6-48b1-8009-cf895ac2d2f8,,1014.11421405619
+556,STAGECOACH TRL,On Street,None,Asphalt,Easy,Easy,609,0d5493d9-c57a-415e-a634-95dc7140416b,4/14/2022 7:08:25 PM,253.588861148699
+557,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,b4131938-4963-485d-8bd2-9e9e9e35c9ae,,489.801461891069
+558,MARIPOSA ST,On Street,None,Asphalt,Easy,Easy,611,994911b0-a6b3-468d-8233-6f4c6ec55e2a,4/14/2022 7:08:25 PM,546.09198551832
+559,SB I-35 TURN AROUND,Off Road,Shared Use Path,Concrete,NA,NA,612,df422c19-f92d-43ce-a4ce-22b576cf02d0,4/14/2022 7:08:25 PM,627.406544010332
+560,CENTERPOINT RD,On Street,None,Asphalt,Easy,Easy,,b0cd42f0-bea0-4cbc-a8a5-e465a573334f,,2.17350781305461
+561,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,,17bb1fea-e1dc-4c42-af1f-b74726b58cfa,,13.1141113866798
+562,BLANCO VISTA BLVD,Off Road,Shared Use Path,Concrete,NA,,12 ft wide,950c416d-6c3b-44b9-b8c8-cc1334e7e4f4,7/17/2018 9:18:37 PM,5594.23140831462
+563,SCOTT ST,On Street,None,Asphalt,Easy,Easy,,628a5d6b-3030-4085-aab6-dcc7306e4e36,,90.3796865350446
+564,LEAH AVE,On Street,None,Asphalt,Intermediate,Intermediate,,666613f9-6861-42ea-883c-de0216b0b56f,,761.507209817869
+565,ROLLING OAKS  ,On Street,None,Asphalt,Easy,Easy,,50a31887-c886-4bbe-b941-e60f3ccb90bc,,2164.2158671477
+566,W DE ZAVALA DR,On Street,None,Asphalt,Easy,Easy,622,321188f8-7768-4807-8cc0-2fb0fde3825d,4/14/2022 7:08:25 PM,432.514760374895
+567,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,624,24f0c5e3-8331-497b-90af-99ab6ead745b,4/14/2022 7:08:25 PM,528.558592207728
+568,ALTO ST,On Street,None,Asphalt,Easy,Easy,625,2b4da245-f5ff-483e-bdcb-3fedc4c1dbea,4/14/2022 7:08:25 PM,183.510645558279
+569,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,8233ceb7-88e1-4809-9689-43e443aebd02,,377.036797441264
+570,N LBJ DR,On Street,None,Asphalt,Easy,Easy,,7e0e5bd8-2e11-47dd-befe-b241d40d096e,,391.085679431824
+571,W HUTCHISON ST,On Street,None,Asphalt,Easy,Easy,628,96647b8d-68a8-4d29-95e2-099b4be0df75,4/14/2022 7:08:25 PM,185.27117267331
+572,ALAMO ST,On Street,Sharrow,Asphalt,Easy,Easy,629,63563ee3-5af2-4248-bc0e-24de66396233,4/14/2022 7:08:26 PM,370.678525575676
+573,AQUARENA SPRINGS DR (UNDER BRIDGE),Off Road,Shared Use Path,Concrete,NA,NA,630,f518a96e-e197-47a0-ae71-67b998b3c276,4/14/2022 7:08:25 PM,3344.27192232998
+574,GRAVEL ST,On Street,None,Asphalt,Easy,Easy,,c9b727f3-b7c8-4ea8-a706-e77881f896b1,,765.926449244496
+575,N LBJ DR,On Street,Dedicated Lane,Asphalt,Intermediate,Intermediate,632,e28188d9-dcec-494e-b6da-c329c8711d88,4/14/2022 7:08:25 PM,223.236362682379
+576,FOXTAIL RUN,On Street,Sharrow,Asphalt,Easy,Easy,633,c78a1f0a-70f2-448d-9772-7af993614f8f,4/14/2022 7:08:26 PM,230.343775276103
+577,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,,ee72453b-1097-4dda-9b37-2af349e56cda,,309.731419279704
+578,CHEATHAM ST,On Street,None,Asphalt,Easy,Easy,635,dad43b45-7c61-4c09-bb52-171ce63a20c1,4/14/2022 7:08:25 PM,203.974111848391
+579,W BLUEBONNET DR,On Street,None,Asphalt,Easy,Easy,636,70970eda-b86a-446d-8b7f-4a63a757aff5,4/14/2022 7:08:25 PM,307.676821525181
+580,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,9eccacbd-e2b0-4f7a-8ca8-48d217f510f9,,470.785219982172
+581,ALAMO ST,On Street,Sharrow,Asphalt,Easy,Easy,638,fd1ee10d-65bf-4b16-aec6-42f726175db4,4/14/2022 7:08:26 PM,375.828286757673
+582,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,639,b9cc194c-a636-4433-be1c-93acbacb1fce,4/14/2022 7:08:25 PM,387.989971477159
+583,RIVER RD,On Street,None,Asphalt,Easy,Easy,,013adecc-efbc-4802-9eb2-5f8eb9794afd,,3275.72502411449
+584,W SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,,b6f7c5fd-25bf-40d4-b025-0ff14af19c36,,218.522249286933
+585,CHEATHAM ST,On Street,None,Asphalt,Easy,Easy,643,0cb50b5f-814f-434d-89b3-62f816bc67a1,4/14/2022 7:08:25 PM,198.484593865063
+586,NB C M ALLEN PKWY N,On Street,None,Asphalt,Easy,Easy,644,02e5bd99-a99e-4202-9cad-c687d5270b2a,4/14/2022 7:08:25 PM,462.446347620752
+587,FRANKLIN DR,On Street,None,Asphalt,Intermediate,Intermediate,646,877dd811-3c57-4360-851f-e37ffb9fcba9,4/14/2022 7:08:25 PM,421.258304031175
+588,N EDWARD GARY ST,On Street,None,Asphalt,Easy,Easy,647,e73bde58-5774-4366-ad22-204365e5c75b,4/14/2022 7:08:25 PM,423.233133183133
+589,POST RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,649,4ffc7784-a4da-40dc-b3f9-279b2c9d7f81,4/14/2022 7:08:26 PM,1324.40432970893
+590,RIVER RD,On Street,None,Asphalt,Easy,Easy,,b1f276e8-2a15-4042-a8da-9826b5c0742b,,325.525302361378
+591,ALAMO ST,On Street,Sharrow,Asphalt,Easy,Easy,651,297ce4a3-1edf-42e6-8888-cc4d5b964615,4/14/2022 7:08:26 PM,359.237007473019
+592,ALABAMA ST,On Street,None,Asphalt,Easy,Easy,,96b41b83-1acb-42fb-a9de-c0a04c0c2164,,341.537703501879
+593,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,654,f1082807-27f9-4a69-a976-2954638516fc,4/14/2022 7:08:26 PM,507.621934155931
+594,S GUADALUPE ST,On Street,None,Asphalt,Difficult,Difficult,,2ce7ebd5-db51-4731-98d0-2e68ac3d001c,,329.19362822764
+595,ALAMO ST,On Street,Sharrow,Asphalt,Easy,Easy,657,129c4df0-ae8b-4af1-820e-b781735d3900,4/14/2022 7:08:26 PM,141.389898512851
+596,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,658,4650ad3a-c29a-4cbc-a532-1b6c186eac3e,4/14/2022 7:08:26 PM,363.476456271984
+597,E HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,659,fd6afe23-9a32-4951-b582-fc5c2b82c919,4/14/2022 7:08:26 PM,661.565841115349
+598,S OLD STAGECOACH RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,3e98bd6e-ae03-43fa-bb88-d2bfeed94b92,4/1/2021 9:07:09 PM,5040.79974078261
+599,ALAMO ST,On Street,Sharrow,Asphalt,Easy,Easy,,88ca5bd2-04c1-4705-a0a2-baea6453c2ed,3/7/2022 10:24:26 PM,180.222830956434
+600,HAZELTON ST,On Street,None,Asphalt,Easy,Easy,662,41aba53c-866e-4750-84d9-2dd033dbb152,4/14/2022 7:08:26 PM,381.275752075275
+601,SB BLANCO VISTA BLVD,On Street,Dedicated Lane,Asphalt,Easy,Easy,,aaaa6a06-93f8-4cbb-8cca-9834ceb3d0e7,,1793.91733164325
+602,S GUADALUPE ST,On Street,None,Asphalt,Easy,Easy,665,4934eaf6-d122-4856-a781-9dd243585f94,4/14/2022 7:08:26 PM,545.548606330559
+603,COTTER AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,666,bad6d12f-4dc4-4c4d-8c23-439df19bcd49,4/14/2022 7:08:26 PM,1197.00369256809
+604,MANDALAY LN,On Street,None,Asphalt,Easy,Easy,667,40806050-9221-44c6-8857-612b3c30d4d4,4/14/2022 7:08:26 PM,353.202650118095
+605,N LBJ DR,On Street,None,Asphalt,Easy,Easy,,b5b7991c-53b3-4b9a-867b-cf80ea90a8f3,,7.2982674950276
+606,W MLK DR,On Street,None,Asphalt,Easy,Easy,,1b757729-ff80-4699-aaf1-3c3cfb98776a,,218.506942634454
+607,CHEATHAM ST,On Street,None,Asphalt,Easy,Easy,671,fa4eef54-f9de-42cb-ba1e-e6b6b9c87562,4/14/2022 7:08:26 PM,252.200331219109
+608,ROLLING OAKS  ,On Street,None,Asphalt,Easy,Easy,,cb04a8ea-b7e6-4d57-93be-4fb643b6f6f1,,213.065279335501
+609,DIXON ST,On Street,Sharrow,Asphalt,Easy,Easy,673,cfc94165-0cb5-456c-b8a0-4fb12edc5879,4/14/2022 7:08:26 PM,272.108839029827
+610,S GUADALUPE ST,On Street,None,Asphalt,Difficult,Difficult,,43c1617d-5bbf-46fc-a9d1-b0adb10a385d,,144.414736133016
+611,W SAN ANTONIO ST,On Street,Sharrow,Asphalt,Easy,Easy,676,c6701453-25a1-46fd-857d-fc2cf09f6ad1,4/14/2022 7:08:26 PM,178.610870453068
+612,COERS DR,On Street,Sharrow,Asphalt,Easy,Easy,677,feead417-401f-4852-bcef-d082212f1c9b,4/14/2022 7:08:26 PM,373.927119266365
+613,MCKIE ST,On Street,None,Asphalt,Easy,Easy,678,c5645a7a-d0e8-4b6c-a324-8de9aae2808b,4/14/2022 7:08:26 PM,142.608006919976
+614,N LBJ DR,On Street,None,Asphalt,Easy,Easy,,2163e4cf-a329-442a-aced-c2e0d74fea1c,,186.929190007822
+615,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,680,2461020e-ce1e-41a1-86d6-b67339ec2112,4/14/2022 7:08:26 PM,463.298822343881
+616,W HUTCHISON ST,On Street,None,Asphalt,Easy,Easy,682,5354255b-81e1-41d9-a5e7-0f3ff28bcf94,4/14/2022 7:08:26 PM,683.685215274852
+617,E HUTCHISON ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,683,6919be73-3ceb-4be4-8101-c6519a96f1ec,4/14/2022 7:08:26 PM,208.763415964645
+618,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,684,2d75a526-2d8e-47cc-835b-2d31e9e2977f,4/14/2022 7:08:26 PM,331.373984381804
+619,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,,d99db5e5-eaa4-45b7-af17-f0172f13c5cf,,72.4130238992758
+620,E HOPKINS ST,Off Road,Shared Use Path,Concrete,Easy,Easy,686,673b99f9-c228-4a40-a3dc-d852fe7a5678,4/14/2022 7:08:26 PM,990.683795475616
+621,HUGHSON DR,Wide Shoulder,None,Asphalt,Easy,Easy,687,f3687306-f9e7-4d13-af2d-7da61a6101fd,4/14/2022 7:08:26 PM,177.252550747974
+622,HAZELTON ST,On Street,None,Asphalt,Easy,Easy,689,4cd9a5cb-299f-46f7-b978-86a776601cac,4/14/2022 7:08:26 PM,344.123951062026
+623,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,690,7e8e65d4-6908-4b53-ac6e-c87fec6f2140,4/14/2022 7:08:26 PM,356.872766912774
+624,W MCCARTY LN,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,6e1f13d2-1773-42a8-9186-32c98cbb66f4,4/1/2021 9:07:09 PM,801.385225534915
+625,E HOPKINS ST,On Street,None,Asphalt,Easy,Easy,,18728be1-ad2e-4464-8979-8724fc6ece7a,,558.839015904379
+626,CRADDOCK AVE,On Street,Dedicated Lane,Asphalt,Easy,Easy,693,53e2c06f-76d5-464c-a2ba-c8c88d120db1,4/14/2022 7:08:26 PM,591.467265160501
+627,N LBJ DR,On Street,None,Asphalt,Difficult,Difficult,,f9a025ab-363f-49b8-b84f-ab567f219e75,,210.589826395647
+628,W HUTCHISON ST,On Street,None,Asphalt,Easy,Easy,695,c27269b6-f68c-4b9e-bf24-db7787e83769,4/14/2022 7:08:26 PM,457.038392969212
+629,HUGHSON DR,Wide Shoulder,None,Asphalt,Easy,Easy,696,65b598cd-25dc-4c02-9ccf-38e0bcf6b3ca,4/14/2022 7:08:26 PM,164.200215686854
+630,W CENTERPOINT RD,Off Road,Shared Use Path,Concrete,NA,,12 ft wide,6e1a338b-346a-486b-8a9d-097389489bc2,7/17/2018 9:01:08 PM,1162.96167376334
+631,BELVIN ST,On Street,Sharrow,Asphalt,Easy,Easy,698,eac9d846-a77a-4304-86a0-db5ee7cea6af,4/14/2022 7:08:26 PM,676.066908879211
+632,MUSTANG LN,On Street,None,Asphalt,Easy,Easy,,6b5961db-c19c-4ae2-a3ec-d50fbf39ce87,,4252.08855227294
+633,BARBARA DR,On Street,None,Asphalt,Easy,Easy,700,92a895af-7bf4-49e8-b1a5-43f15fbae68b,4/14/2022 7:08:26 PM,666.5258971655
+634,VICTORY GARDENS,Off Road,Park Trail,Concrete,NA,,701,887884b5-1af5-4daa-9b01-074eb6b8c5a6,4/14/2022 7:08:26 PM,1666.30484113993
+635,E SAN ANTONIO ST,On Street,None,Asphalt,Easy,Easy,702,142a4072-bb49-4a40-ac2e-32a59135ad81,4/14/2022 7:08:26 PM,205.919281593387
+636,E HOLLAND ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,703,08d41a91-6a5a-44cf-879c-1d6f9402c4f9,4/14/2022 7:08:26 PM,275.775553328279
+637,CHEATHAM ST,On Street,None,Asphalt,Easy,Easy,704,782dc838-8ac0-4af7-a0ed-3811565ca785,4/14/2022 7:08:26 PM,405.542570227628
+638,N BISHOP ST,On Street,Sharrow,Asphalt,Intermediate,Intermediate,705,0e11540c-3da2-428e-b0fa-231e00b41be6,4/14/2022 7:08:26 PM,407.419036638076
+639,CENTERPOINT RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,5542417c-49b1-4fdb-a1a4-9acbc96092c9,4/1/2021 9:07:09 PM,5609.67187679762
+640,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,707,e7a475a0-dd01-436e-ad47-ab789ce9d74e,4/14/2022 7:08:26 PM,900.443628751055
+641,HAZELTON ST,On Street,None,Asphalt,Easy,Easy,708,f9183153-bd6f-492e-a764-b7bc4bf2cccf,4/14/2022 7:08:26 PM,427.094445494059
+642,HAZELTON ST,On Street,None,Asphalt,Easy,Easy,710,5baab72d-b9b8-4971-90f7-49f676d03a04,4/14/2022 7:08:26 PM,356.703926118158
+643,HUNTERS HILL DR,On Street,Sharrow,Asphalt,Easy,Easy,711,d0a2ebe2-c158-4738-ae9b-aed636ee025d,4/14/2022 7:08:26 PM,525.185393194722
+644,SB C M ALLEN PKWY N,On Street,None,Asphalt,Easy,Easy,,6b17eecd-66c8-4a52-a960-c13cbfcaecac,,436.400184870018
+645,CHUCK NASH LP,On Street,Dedicated Lane,Asphalt,Easy,Easy,713,d86465e6-6e90-4b7d-85ae-ce0b14e59f63,4/14/2022 7:08:26 PM,899.712145573952
+646,MARIPOSA ST,On Street,None,Asphalt,Easy,Easy,,2451cfed-4462-4790-8e49-4feddb6e0e5e,,255.247858074946
+647,COLUMBIA AVE,On Street,None,Asphalt,Easy,Easy,715,c5456bc8-d69d-4374-891b-5f309d43e50c,4/14/2022 7:08:26 PM,366.900707125435
+648,CENTERPOINT RD,Wide Shoulder,None,Asphalt,Intermediate,Intermediate,,e3e200f9-09be-4ebb-87af-503fa97a7eb0,4/1/2021 9:07:09 PM,1687.47118974134
+649,S C M ALLEN PKWY,On Street,Dedicated Lane,Asphalt,Easy,Easy,717,bf3a4afa-c78f-49a5-8297-44eb65a13ed8,4/14/2022 7:08:26 PM,454.316996353599
+650,BROADWAY ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,718,de6b6ff6-fb08-4957-8aa2-f80c2cace7d4,4/14/2022 7:08:26 PM,332.076356798367
+651,GUADALUPE ST,Off Road,Shared Use Path,Concrete,NA,,719,55fea4a9-8d3f-4677-8250-0c9da60337bf,4/14/2022 7:08:26 PM,396.576383569669
+652,HAZELTON ST,On Street,None,Asphalt,Easy,Easy,721,2ac895f0-0939-4476-98b0-4768863c12a5,4/14/2022 7:08:26 PM,646.542080426469
+653,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,722,73ae28b1-78a8-4fc7-80fc-63f5f3ae3549,4/14/2022 7:08:26 PM,756.447443722938
+654,N COMANCHE ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,723,64d454d9-58ec-47a4-9e4e-61c251645394,4/14/2022 7:08:26 PM,434.308778507949
+655,HUGHSON DR,Wide Shoulder,None,Asphalt,Easy,Easy,724,b54b6113-3605-4618-a9d3-c7622b50bba7,4/14/2022 7:08:26 PM,317.382927098341
+656,W SAN ANTONIO ST,On Street,Sharrow,Asphalt,Easy,Easy,,a185ea9f-85cf-4056-adb9-d1d5ca4a6593,,177.432106209513
+657,RIVERSIDE DR,On Street,None,Asphalt,Easy,Easy,,a09cd89d-0650-4226-a459-903c56b8afc5,,691.650812090589
+658,YARRINGTON RD,On Street,None,Asphalt,Easy,Easy,,99e513ae-8234-4c30-a4c8-7dc1e087fb91,,495.320846981064
+659,STAPLES RD,On Street,None,Asphalt,Easy,Easy,,75a9e163-c681-4b8f-9a57-f5e3cb46eb28,,101.892232514556
+660,RIVER RD,On Street,Dedicated Lane,Asphalt,Easy,Easy,729,740ec63f-e948-452a-8a1a-331e9a47c69c,4/14/2022 7:08:26 PM,2166.61896267665
+661,MANDALAY LN,On Street,None,Asphalt,Easy,Easy,730,031225b2-7afe-494f-bc03-8c712e970393,4/14/2022 7:08:26 PM,166.589032187251
+662,FRANKLIN DR,On Street,None,Asphalt,Easy,Easy,731,77f0301b-a715-423b-846b-9b2e3871f448,4/14/2022 7:08:26 PM,358.859863825702
+663,N COMANCHE ST,On Street,Dedicated Lane,Asphalt,Easy,Easy,732,c4d50be3-c125-434f-9af0-117be2627d94,4/14/2022 7:08:26 PM,447.308375267764
+664,S LBJ DR,On Street,None,Asphalt,Intermediate,Intermediate,One Way,ae757a80-12d9-49e1-89ef-74e1072a7c3c,3/24/2021 8:48:54 PM,712.241653718363
+665,AQUARENA SPRINGS DR,Off Road,Shared Use Path,Concrete,NA,,734,b322efe2-64c7-4d7c-b620-bdb31b24e8ea,4/14/2022 7:08:26 PM,372.751041559057
+666,NB IH 35,Off Road,Shared Use Path,Concrete,NA,,10 ft wide,4b5c6653-f196-4e33-bc82-f80f1578d8c6,7/17/2018 7:40:14 PM,180.887648856177
+667,NB IH 35,Off Road,Shared Use Path,Concrete,NA,,739,0a484b37-5c74-405f-a34a-a7f7083623a9,4/14/2022 7:08:26 PM,432.383736893374
+668,CITY PARK,Off Road,Shared Use Path,Concrete,NA,,8 ft shared use path,4b23adc5-9d44-4953-88be-75f729b1b5c1,7/17/2018 4:31:05 PM,433.554709216103
+669,CHILDREN'S PARK,Off Road,Park Trail,Earthen,NA,,741,c38dc309-015a-49a6-911d-1f2ec31b80d9,4/14/2022 7:08:26 PM,224.330683530109
+670,NB IH 35,On Street,Conflict Zone,Asphalt,Intermediate,Intermediate,NB IH 35 Crossing,188eb632-c856-4fdb-970e-6b9cd635ed80,7/17/2018 7:41:00 PM,38.4627655089153
+671,SB IH 35,Off Road,Shared Use Path,Concrete,NA,NA,745,771015a4-08d3-4649-811a-610e5c57a0e4,4/14/2022 7:08:26 PM,459.137487617774
+672,SB I-35 TURN AROUND,On Street,Conflict Zone,Asphalt,Intermediate,Intermediate,SB IH 35 underpass crossing,dc83c0b8-024a-4c41-868d-5aea395e8c6e,7/17/2018 7:45:56 PM,32.6234236581079
+673,N LBJ DR,On Street,None,Asphalt,Easy,Easy,,77110975-c607-46b5-ac51-543d7f6890bc,7/17/2018 8:09:22 PM,22.0194048619356
+674,E HOPKINS ST,Off Road,Shared Use Path,Concrete,NA,,748,101c85f5-1bcd-410d-98ec-a904d5e7a06a,4/14/2022 7:08:26 PM,382.629092674115
+675,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,a7b81737-85a5-488a-8416-7e535c668bd3,7/18/2018 3:32:25 PM,220.600312053257
+676,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,cbd1f329-77c9-44d9-914e-a560a877f1a3,7/18/2018 3:32:25 PM,388.762000464898
+677,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,2bd5aa8d-d9cc-4ba0-ade2-11b59b5cbd06,7/18/2018 3:32:25 PM,598.53050890911
+678,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,5aee16e3-f27b-425a-9167-7740d1a4f86e,7/18/2018 3:32:25 PM,270.826791240363
+679,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,df719fbd-d4d3-4f85-9fe9-65cc975ffd5f,7/18/2018 3:32:25 PM,328.337116710291
+680,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,00ed4de9-6350-488f-9597-2fc67ca2990e,7/18/2018 3:32:25 PM,301.397368018844
+681,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,308038f6-d22f-436d-8b48-cb7078d99599,7/18/2018 3:32:25 PM,473.974350883402
+682,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,986644c2-4244-4013-87ae-9f9bbfba7741,7/18/2018 3:32:25 PM,603.31685311227
+683,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,4103ea52-2c1d-4c33-bc51-178e9f7c24bf,7/18/2018 3:32:25 PM,496.659901915531
+684,Barnes Dr,Off Road,Shared Use Path,Crushed Granite,NA,,,e0aeb7f3-0fbd-4708-b6cf-6e5838b0651b,7/18/2018 3:32:25 PM,987.448582444872
+685,Saddler Dr,Off Road,Shared Use Path,Concrete,NA,,760,1f080af3-b9b7-4d99-a651-425795a4a6a8,4/14/2022 7:08:26 PM,868.722161581677
+686,Saddler Dr,Off Road,Shared Use Path,Concrete,NA,,768,c7db09ae-ad0e-411a-a02e-fb3d0af5bf73,4/14/2022 7:08:26 PM,1012.19580332148
+687,E HOPKINS ST,Off Road,Shared Use Path,Concrete,Easy,Easy,769,4ac48579-b94c-4397-935a-76588e247a85,4/14/2022 7:08:26 PM,1914.79969366187
+688,E Hopkins St,On Street,Shared Use Path,Concrete,Easy,Easy,773,36df1708-2392-4100-addd-7b7b21c3cce0,4/14/2022 7:08:26 PM,650.81103269143
+689,N Guadalupe St.,On Street,Two-Way Protected Lane,Asphalt,Easy,Easy,774,0a4dd064-e3cc-4012-9239-bc3478aaa351,4/14/2022 7:08:26 PM,380.720422297831
+690,N Guadalupe St.,On Street,Two-Way Protected Lane,Asphalt,Easy,Easy,775,1589d113-eb0f-4271-ad51-3bbafb701702,4/14/2022 7:08:26 PM,377.291767709415
+691,N Guadalupe St.,On Street,Two-Way Protected Lane,Asphalt,Easy,Easy,776,196ebced-9295-4203-9592-5a42a9a8189d,4/14/2022 7:08:26 PM,419.624127497496
+692,S Guadalupe St,On Street,Two-Way Protected Lane,Asphalt,Easy,Easy,777,4f8b88c5-4d9c-4f11-a836-e9f485aa779e,4/14/2022 7:08:26 PM,747.16858679566
+693,N Guadalupe St.,On Street,Two-Way Protected Lane,Asphalt,Easy,Easy,778,19be0688-8f60-4111-8321-610c72cc3807,4/14/2022 7:08:26 PM,217.567449920137
+694,N Guadalupe St,On Street,Two-Way Protected Lane,Asphalt,Easy,Easy,Constructed mid 2021,b8f81460-89b9-4cd9-93be-867bec597b52,4/1/2021 7:56:33 PM,320.149482335854
+695,N Guadalupe St.,On Street,Two-Way Protected Lane,Asphalt,Easy,Easy,780,03b49c02-0e77-44b1-8887-eb3345fe6b39,4/14/2022 7:08:26 PM,201.196366400602
+696,,On Street,Dedicated and Buffered Lane,Asphalt,Easy,,,36a37539-9d13-43b9-b415-32463a582ac2,4/1/2021 9:04:29 PM,389.204086744781
+697,,On Street,Dedicated and Buffered Lane,Asphalt,Easy,,782,5fa9dcf5-e023-46cd-a137-5191e5ddbf9c,4/14/2022 7:08:26 PM,440.434689716201
+698,S Guadalupe St,On Street,Dedicated and Buffered Lane,Asphalt,Easy,NA,783,0385fb6e-8504-4f44-9cf1-8880049fff1c,4/14/2022 7:08:26 PM,877.493808422213
+699,Grove,On Street,Dedicated and Buffered Lane,Asphalt,Easy,,784,9bff63e5-cb31-4f70-89e0-24a63aaf0d6a,4/14/2022 7:08:26 PM,207.24514744651
+700,Grove,On Street,Dedicated and Buffered Lane,Asphalt,Easy,,785,c56e9516-6b0d-4c58-b4b7-d22ee52cfab4,4/14/2022 7:08:26 PM,194.446428269313
+701,FM 110,Wide Shoulder,None,Asphalt,,,,1039b4fa-c739-4643-bc82-906d2d42e737,4/1/2021 9:07:09 PM,5408.07324601647
+702,FM 110,Wide Shoulder,None,Asphalt,,,,fba80907-06d9-4eb7-bf2d-b840a7563dfa,4/1/2021 9:07:09 PM,5701.26397511396
+703,FM 110,Wide Shoulder,None,Asphalt,,,,8f050ef6-0aad-49d9-8800-518843df1a4b,4/1/2021 9:07:09 PM,1066.19248914694
+704,FM 110,Wide Shoulder,None,Asphalt,,,,b948411d-958a-46e5-bb35-e3cb1616b967,4/1/2021 9:07:09 PM,5631.82238308485
+705,Philo,On Street,None,Asphalt,,,,4411b657-be6b-4bc8-ba6e-509a74237dab,4/1/2021 4:09:02 PM,2409.70993793006
+706,Willow Creek,On Street,None,Asphalt,,,,d9393ae4-a3a7-4424-8fa3-cb98b7aaa315,4/1/2021 4:09:58 PM,620.354363947718
+707,Reimer,On Street,None,Asphalt,,,,df218cce-a44d-4ab9-a1fc-1160bdc952b0,4/1/2021 4:09:38 PM,476.154590686735
+708,Rolling Oak,On Street,None,Asphalt,,,,8e091986-e071-4ebf-a93f-1a832de06cce,4/1/2021 4:10:45 PM,1338.83811455385
+709,Posey Rd,Wide Shoulder,None,Asphalt,,,,7779aa86-8e39-43dc-8229-2febfd2d83d0,4/1/2021 9:07:09 PM,2417.5379493305
+710,Old Bastrop,Wide Shoulder,None,Asphalt,,,,ea3325d5-a2f0-402f-9dba-df903524c57f,4/1/2021 9:07:09 PM,5623.93591837537
+711,Hwy 21,Wide Shoulder,None,Asphalt,Difficult,Difficult,,9fa43f9a-08a4-42e0-bb59-d47784e61629,4/1/2021 9:07:09 PM,6186.98227350644
+712,Del Sol,On Street,None,Asphalt,,,,8f336d3e-1a85-4437-bead-57ddd8d60aa8,4/1/2021 4:59:12 PM,324.11897172688
+713,Del Sol,On Street,None,Asphalt,,,,8cb3e702-5c1a-447e-bc5d-f14e3fcd40e1,4/1/2021 4:59:12 PM,326.231232601546
+714,Parkdale,On Street,None,Asphalt,,,,fdb5f678-e010-4112-a912-36f8c5f2b2a9,4/1/2021 4:59:17 PM,969.12531624748
+715,Del Sol,On Street,None,Asphalt,,,,f4f250c6-958b-4b11-9375-8bd075e368ef,4/1/2021 4:59:12 PM,129.748026158431
+716,Ramon Lucia Park,Trail,Shared Use Path,Concrete,,,1196,fc7d9baf-9188-4c2a-8238-a2b47f88359d,4/14/2022 7:08:26 PM,1215.06386385181
+717,Woods St,On Street,None,Asphalt,Easy,Easy,,a6802445-7ace-4a2d-b1b1-e9f87d553a67,4/1/2021 7:58:12 PM,361.252088072341
+718,Woods St,On Street,None,Asphalt,Easy,Easy,,44468dfe-974a-4e2b-ad5a-15e45d64b72a,4/1/2021 7:58:12 PM,388.635823929507
+719,Cottonwood pkwy,On Street,None,Asphalt,,,,d3465598-e5aa-4a09-86b6-cb6037cec904,3/7/2022 8:24:30 PM,1292.54881201338
+720,RIO VISTA ST,On Street,None,Asphalt,,,,759d66ec-070e-403c-8189-6f22f66626ad,3/9/2022 5:31:38 PM,634.523066364476
+721,Medical Pkwy,On Street,None,Asphalt,,,,19953bc7-7f18-4409-9e2b-bf8d5430db94,3/9/2022 5:52:56 PM,1756.15889102083
+722,N Mitchell Ave,On Street,None,Asphalt,,,,36ae247b-8a30-4d0f-ac82-d9562b90b8cf,3/10/2022 4:13:06 PM,443.127978992912
+723,Leah Ave,On Street,None,Asphalt,,,,fd6fdc30-ba75-4dd2-829e-fd52fca44e55,3/10/2022 4:46:31 PM,235.59764917197
+724,Girard Ave,On Street,None,Asphalt,,,,0592c138-5289-40e4-aa3f-2b2756defd4b,3/16/2022 2:31:49 PM,924.48940303966
+725,Van Horn Trace ,On Street,Dedicated Lane,Concrete,Easy,Easy,Also contains a Shared Use Path on the South side ,27193ade-94c6-43d5-8a39-98d0be4749ee,3/29/2024 3:11:45 PM,3387.99313012037
+726,El Rio St,On Street,Dedicated Lane,Concrete,Easy,Easy,,4380e87d-f0d6-4e7e-bdca-46434c372e58,3/28/2024 2:46:18 PM,1169.88237208512
+727,Academy St ,On Street,Dedicated and Buffered Lane,Concrete,Easy,Easy,,8fc2cc6b-037d-4561-9d88-becd0431d70a,3/28/2024 3:28:50 PM,1491.29913726904
+728,W Sessom Dr,On Street,Dedicated and Buffered Lane,Concrete,Difficult,Intermediate,,dcecc317-3997-4235-8877-d6efe25c2a4f,3/28/2024 3:38:14 PM,2345.09960127072
+729,W Sessom Dr,On Street,Dedicated and Buffered Lane,Concrete,Difficult,Intermediate,,5fc74967-9e11-4e94-8013-bb897a0985e1,3/28/2024 3:38:14 PM,425.520967990136
+730,Craddock Ave,Off Road,Shared Use Path,Concrete,Easy,Easy,SE Side only ,1479b0a8-8672-418f-b703-33facc87f234,3/29/2024 3:00:00 PM,2095.25798543817
+731,Craddock Ave,On Street,Dedicated and Buffered Lane,Concrete,Easy,Easy,Also contains Shared Use Path on the SE side,94468540-8601-41f7-b795-6001f8ec7a4d,3/29/2024 3:08:04 PM,4318.98450054963
+732,Esplanade Pkwy ,Off Road,Shared Use Path,Concrete,Easy,Easy,,3e190505-7940-4dc0-809a-772d2216dca9,3/29/2024 3:11:45 PM,2573.35763803135

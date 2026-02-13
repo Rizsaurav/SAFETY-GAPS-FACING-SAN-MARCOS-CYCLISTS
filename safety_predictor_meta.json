@@ -1,0 +1,22 @@
+{
+  "features": [
+    "speed_limit_mph",
+    "number_of_lanes",
+    "road_pavement_width_ft",
+    "has_sidewalk",
+    "max_lumens",
+    "fac_Conflict Zone",
+    "fac_Dedicated Lane",
+    "fac_Dedicated and Buffered Lane",
+    "fac_No Formal Facility",
+    "fac_Protected Lane",
+    "fac_Shared Use Path",
+    "fac_Sharrow"
+  ],
+  "target": "CSI",
+  "cv_r2_mean": 0.999863963768546,
+  "cv_r2_std": 9.284671741021427e-05,
+  "cv_rmse_mean": 0.2039010592017621,
+  "n_samples": 1191,
+  "n_features": 12
+}
